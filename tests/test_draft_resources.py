@@ -29,6 +29,15 @@ class DraftingTests(unittest.TestCase):
     def test_complete_citations_and_matched_evidence_pass(self):
         self.assertEqual(drafting.validate_draft(self.draft, self.sources), [])
 
+    def test_long_prepared_article_requires_explicit_length_allowance(self):
+        for section in self.draft['sections']:
+            for paragraph in section['paragraphs']:
+                paragraph['text'] = ' '.join(['Editorial'] * 210)
+        self.assertTrue(any('950' in x for x in drafting.validate_draft(self.draft, self.sources)))
+        self.assertEqual(drafting.validate_draft(self.draft, self.sources, max_words=1800), [])
+        self.draft['sections'][0]['paragraphs'][0]['evidence'][0]['quote'] = 'An invented unsupported source passage.'
+        self.assertTrue(drafting.validate_draft(self.draft, self.sources, max_words=1800))
+
     def test_invented_evidence_fails(self):
         self.draft['sections'][0]['paragraphs'][0]['evidence'][0]['quote'] = 'This is not present in the real retrieved source page.'
         self.assertTrue(drafting.validate_draft(self.draft, self.sources))

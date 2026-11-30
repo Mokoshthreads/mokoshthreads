@@ -175,7 +175,7 @@ def domain(url):
     return '.'.join(urllib.parse.urlsplit(url).hostname.lower().split('.')[-2:])
 
 
-def validate_draft(draft, sources):
+def validate_draft(draft, sources, *, max_words=950):
     problems = []
     used = set()
     if not 3 <= len(draft['sections']) <= 7:
@@ -201,8 +201,8 @@ def validate_draft(draft, sources):
                     evidence_refs.add(sid)
             if not refs <= evidence_refs:
                 problems.append('A citation lacks a matched evidence passage.')
-    if not 450 <= words <= 950:
-        problems.append('Article body must be between 450 and 950 words.')
+    if not 450 <= words <= max_words:
+        problems.append(f'Article body must be between 450 and {max_words} words.')
     if len({domain(sources[sid]['url']) for sid in used}) < 2:
         problems.append('At least two source domains must support the article.')
     return sorted(set(problems))
@@ -321,7 +321,7 @@ def resolve_evidence(draft, passages):
                 paragraph['source_ids'] = list(dict.fromkeys(resolved))
 
 
-def review_prepared(draft, sources, passages):
+def review_prepared(draft, sources, passages, *, max_words=950):
     paragraphs = [p for section in draft['sections'] for p in section['paragraphs']]
     ids = [f'p{i}' for i in range(1, len(paragraphs) + 1)]
     schema = obj({'approved': {'type': 'boolean'}, 'issues': {'type': 'array', 'items': ISSUE},
@@ -352,7 +352,7 @@ def review_prepared(draft, sources, passages):
         paragraph['evidence'] = [dict(item) for item in evidence]
         paragraph['source_ids'] = list(dict.fromkeys(item['source_id'] for item in evidence))
     issues += [{'claim': 'Prepared article checks', 'reason': problem, 'evidence_needed': 'Review the draft and supporting sources.',
-                'source_urls': [s['url'] for s in sources.values()]} for problem in validate_draft(draft, sources)]
+                'source_urls': [s['url'] for s in sources.values()]} for problem in validate_draft(draft, sources, max_words=max_words)]
     if not review['approved'] and not issues:
         issues.append({'claim': draft['title'], 'reason': 'The source review did not approve this draft.',
                        'evidence_needed': 'Additional reliable source evidence.', 'source_urls': []})
@@ -400,7 +400,8 @@ def process(root, topic):
     passages = evidence_passages(sources, topic['title'])
     prepared = root / '_editorial/prepared' / (topic['id'] + '.json')
     if prepared.exists():
-        return review_prepared(json.loads(prepared.read_text()), sources, passages)
+        return review_prepared(json.loads(prepared.read_text()), sources, passages,
+                               max_words=1800 if topic.get('long_form') is True else 950)
     source_context = json.dumps({'sources': sources, 'passages': passages}, ensure_ascii=False)
     draft, _ = api('Write a plain-English factual article targeting 650–800 words, strictly between 450 and 950 words, titled ' + topic['title'] + '. '
         'Use 3–7 short sections, neutral prose and no personal commentary. Every paragraph must have source_ids and short exact evidence quotes from those retrieved sources. Each source_id cited in a paragraph must have its own exact matching evidence quote in that paragraph. Cite only the sources actually used; do not add extra IDs without evidence. '

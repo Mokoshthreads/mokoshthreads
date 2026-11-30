@@ -129,7 +129,8 @@
       ]
     }
   ],
-  "sources": {
+  "sources": {},
+  "previous_sources": {
     "s1": {
       "url": "https://sovietwatchmuseum.com/catalogs?utm_source=openai",
       "sha256": "3e8cd5ade05f79e7355a3b782cc66a650d1b29368b99cd3e8d7421137fbdf848"
