@@ -175,18 +175,30 @@
   "issues": [],
   "sources": {
     "s1": {
+      "url": "https://science.nasa.gov/mission/vostok-1/"
+    },
+    "s2": {
+      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Alexei_Leonov_first_man_to_walk_in_space"
+    },
+    "s3": {
+      "url": "https://www.nasa.gov/mission/apollo-soyuz-test-project/"
+    },
+    "s4": {
+      "url": "https://www.nasa.gov/history/55-years-ago-the-first-spacewalk/"
+    },
+    "s5": {
       "url": "https://sturmanskie.com/",
       "sha256": "05d0a758ae18193666bf8e0d1194de3dbe6fba7e9d56f6c37ab7cd7437a09885"
     },
-    "s2": {
+    "s6": {
       "url": "https://univaque-watches.com/soviet-space-watches-complete/",
       "sha256": "db6aab177c9b480fe2e400904d91409b5973cb593aae74b083f1ed8c7c44ba74"
     },
-    "s3": {
+    "s7": {
       "url": "https://www.watch-wiki.net/doku.php?id=poljot",
       "sha256": "5a5f5a1abbe001ed34ffb0f3a4f193c0a0d037121a12611a833604429e2c9779"
     },
-    "s4": {
+    "s8": {
       "url": "https://monochrome-watches.com/5-things-ive-learned-when-visiting-raketa-a-russian-manufacture-and-how-different-it-is-from-switzerland/",
       "sha256": "9da69f827dfe43728139bc76675bc0d5360c3576a0942012b7b4e13471652b7e"
     }
