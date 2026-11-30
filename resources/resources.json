@@ -224,18 +224,21 @@
       "id": "slava-everyday-watches",
       "title": "Slava Watches: Everyday Soviet Timekeeping",
       "category": "Watch History",
-      "excerpt": "Article in preparation.",
+      "excerpt": "The Second Moscow factory, everyday dial designs and two-barrel movements: a practical history of Slava and the details that distinguish individual watches.",
       "url": "./slava-everyday-watches/",
-      "image": "",
-      "imageAlt": "",
+      "image": "../images/watches/IMG_3690.jpg",
+      "imageAlt": "Slava Moscow watch from the Mokosh Threads catalogue",
       "date": "2026-12-14",
       "readingTime": 4,
-      "tags": [],
+      "tags": [
+        "Watch History"
+      ],
       "featured": false,
       "published": false,
-      "readyToPublish": false,
+      "readyToPublish": true,
       "series": "weekly-editorial",
-      "seriesOrder": 5
+      "seriesOrder": 5,
+      "publishAt": "2026-12-14T12:00:00+08:00"
     },
     {
       "id": "pobeda-victory",
