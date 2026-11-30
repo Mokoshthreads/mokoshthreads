@@ -126,7 +126,8 @@
       ]
     }
   ],
-  "sources": {
+  "sources": {},
+  "previous_sources": {
     "s1": {
       "url": "https://horologyatlas.com/watchmakers/first-moscow-watch-factory?utm_source=openai",
       "sha256": "f51d23634e7c7017f2c1779c409853bfc790223f25bedc0738512a213c4daa40"
@@ -139,5 +140,6 @@
       "url": "https://www.coronet.org/new-1minute-reads/what-is-the-first-moscow-watch-factory?utm_source=openai",
       "sha256": "d1ae049aaccea7fcde61a87a2747e333e594132c5aa96050a1ac464c3dfd6e4e"
     }
-  }
+  },
+  "research_note": "Fresh research requested: omit the unsupported Stalin-approval anecdote and verify the expanded account against actual readable sources."
 }
