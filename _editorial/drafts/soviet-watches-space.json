@@ -8,5 +8,27 @@
       "source_urls": []
     }
   ],
-  "sources": {}
+  "sources": {
+    "s1": {
+      "url": "https://www.nasa.gov/history/60-years-ago-yuri-gagarin-becomes-the-first-human-in-space/"
+    },
+    "s2": {
+      "url": "https://www.nasa.gov/history/60-years-ago-the-first-spacewalk/"
+    },
+    "s3": {
+      "url": "https://www.nasa.gov/mission/apollo-soyuz/"
+    },
+    "s4": {
+      "url": "https://sturmanskie.com/"
+    },
+    "s5": {
+      "url": "https://univaque-watches.com/soviet-space-watches-complete/"
+    },
+    "s6": {
+      "url": "https://www.watch-wiki.net/doku.php?id=poljot"
+    },
+    "s7": {
+      "url": "https://monochrome-watches.com/5-things-ive-learned-when-visiting-raketa-a-russian-manufacture-and-how-different-it-is-from-switzerland/"
+    }
+  }
 }
