@@ -111,19 +111,33 @@
     ],
     "concerns": []
   },
-  "issues": [],
+  "issues": [
+    {
+      "claim": "Editorial source-quality cross-check",
+      "reason": "Replace reliance on the commercial factory-history summary with dedicated history and calibre references before final approval. New URLs are research leads until actually retrieved.",
+      "evidence_needed": "Re-fetch independent watch references and review the prepared article against their full text.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dueber-Hampden_Watch_Company?utm_source=openai",
+        "https://wiki.grail-watch.com/index.php/Poljot_3133?utm_source=openai",
+        "https://www.watch-wiki.net/doku.php?id=poljot",
+        "https://calibercorner.com/poljot-caliber-3133/"
+      ]
+    }
+  ],
   "sources": {
     "s1": {
       "url": "https://en.wikipedia.org/wiki/Dueber-Hampden_Watch_Company?utm_source=openai",
       "sha256": "2737abfdcc97a4c48369aa5bdbb2fe4ca1d9be29faf7011db47bf127ff76fd0f"
     },
-    "s2": {
-      "url": "https://firstedition.shop/articles/from-hampden-machines-to-vostok-divers-how-soviet-watch-factories-endured?utm_source=openai",
-      "sha256": "66ed6ba0e566e151d12a7b6ee074a1e207cb10ff98a53be33885fb5049616b65"
-    },
     "s3": {
       "url": "https://wiki.grail-watch.com/index.php/Poljot_3133?utm_source=openai",
       "sha256": "1ce5b8a7aa8f52148fff71576e947fc50d5d7fe53d526334761825f8926de0d5"
+    },
+    "s4": {
+      "url": "https://www.watch-wiki.net/doku.php?id=poljot"
+    },
+    "s5": {
+      "url": "https://calibercorner.com/poljot-caliber-3133/"
     }
   }
 }
