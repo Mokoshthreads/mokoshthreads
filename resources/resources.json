@@ -296,12 +296,17 @@
       "category": "Watch History",
       "excerpt": "Gagarin, Sturmanskie, Leonov and Strela: a guide to the documented missions, reported watch connections and later commemorative designs.",
       "url": "./soviet-watches-space/",
-      "image": "",
-      "imageAlt": "",
+      "image": "../images/watches/IMG_3577.jpg",
+      "imageAlt": "A watch from the Mokosh Threads catalogue with Buran spacecraft imagery on its dial.",
       "date": "2027-01-04",
-      "readingTime": 4,
+      "readingTime": 8,
       "tags": [
-        "Watch History"
+        "Soviet watches",
+        "Space history",
+        "Gagarin",
+        "Sturmanskie",
+        "Leonov",
+        "Strela"
       ],
       "featured": false,
       "published": false,
