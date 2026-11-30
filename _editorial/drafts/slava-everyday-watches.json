@@ -9,8 +9,7 @@
           {
             "text": "Slava is associated with the Second Moscow Watch Factory, a different manufacturing history from the First Moscow factory linked with Poljot. The name is commonly translated as glory. Looking at Slava through ordinary wristwatches, calendar displays and catalogue designs provides a useful perspective on Soviet timekeeping beyond the better-known stories of spaceflight and specialist equipment. It is a way into the watches made for regular use.",
             "source_ids": [
-              "s1",
-              "s3"
+              "s1"
             ]
           },
           {
@@ -34,8 +33,7 @@
           {
             "text": "This variety is visible in the historical catalogues. The Slava archive includes catalogues from different Soviet decades, allowing cases, dial layouts and listed specifications to be compared. Such material is more useful for identifying a watch than assuming that one photograph represents the whole brand. It also makes a practical distinction between the general history of the factory and the particular products it offered at a given time.",
             "source_ids": [
-              "s3",
-              "s4"
+              "s1"
             ]
           }
         ]
@@ -52,7 +50,6 @@
           {
             "text": "For someone looking at a surviving example, begin with what can actually be seen: the hands, hour markers, calendar windows and wording on the dial. Then compare that layout with the appropriate catalogue or movement reference. The language used for a weekday display is another detail to record when researching the watch. Read the complete arrangement, rather than treating a calendar window as a complete identification by itself.",
             "source_ids": [
-              "s1",
               "s2"
             ]
           }
@@ -64,14 +61,12 @@
           {
             "text": "Slava’s mechanical movement family is known for an unusual feature: two mainspring barrels. A barrel houses a spring that stores the energy used by the mechanism. The arrangement is a distinctive part of these movements, giving the watches an engineering interest beyond their dial designs. It is a feature to check in the movement family being discussed, not a description that should be applied to every product ever sold under the name.",
             "source_ids": [
-              "s2",
-              "s1"
+              "s2"
             ]
           },
           {
             "text": "Winding system and calendar arrangement are separate questions. A hand-wound watch receives energy when the wearer winds the crown; an automatic movement adds a mechanism that winds through movement of the watch. Within Slava’s range, the actual movement reference helps establish those features. A count of calendar windows, a case shape or a familiar dial colour cannot replace that reference when identifying the mechanism.",
             "source_ids": [
-              "s1",
               "s2"
             ]
           }
@@ -83,14 +78,13 @@
           {
             "text": "The historical catalogues show why Slava should be approached as a range of watches. Different case shapes, dial arrangements and models for different wearers appear within the brand’s output. An everyday watch could have a restrained design or a more decorative appearance. Looking across several documented examples provides a richer picture than assigning the brand one permanent visual style or one fixed set of technical features.",
             "source_ids": [
-              "s4"
+              "s1"
             ]
           },
           {
             "text": "The photographs here show Slava watches already included in the Mokosh Threads catalogue. They illustrate individual examples, rather than serving as archival proof of the entire factory’s output. When comparing a photographed watch with a period catalogue, look for the combination of case, dial and movement information. Similarity in one feature is a starting point for research, not a complete statement about the object’s history.",
             "source_ids": [
-              "s4",
-              "s1"
+              "s4"
             ]
           }
         ]
@@ -101,14 +95,13 @@
           {
             "text": "For a vintage example, separate its historical specification from its present condition. Ask which movement is fitted, whether the watch has been serviced, what is known about replacement parts, and whether any calendar function has been demonstrated. Use the operating instructions appropriate to the movement before adjusting unfamiliar controls. These are practical questions about the particular watch, not conclusions that can be drawn from its brand name.",
             "source_ids": [
-              "s2",
-              "s1"
+              "s2"
             ]
           },
           {
             "text": "Slava’s place in Soviet watch history is interesting because it brings design variety and mechanical details into the context of everyday timekeeping. The factory history, the later brand name, the catalogue reference and the condition of an individual watch each answer a different question. Reading them together helps explain both what a Slava was designed to offer and what can reasonably be established about a surviving example today.",
             "source_ids": [
-              "s3"
+              "s1"
             ]
           }
         ]
@@ -116,26 +109,15 @@
     ],
     "concerns": []
   },
-  "issues": [
-    {
-      "claim": "Final chronology source cross-check",
-      "reason": "Replace reliance on the marketplace summary with a historical reference; the actual movement archive and Slava catalogue/archive sources remain available.",
-      "evidence_needed": "Re-fetch and review the factory-origin and brand chronology against the replacement historical reference.",
-      "source_urls": [
-        "https://en.wikipedia.org/wiki/Slava_watches",
-        "https://watch-movements-archive.com/watch-movement/slava-2428/?utm_source=openai",
-        "https://sovietaly.it/en/history-of-slava-the-second-moscow-watch-factory/?utm_source=openai",
-        "https://slava.su/en?utm_source=openai"
-      ]
-    }
-  ],
+  "issues": [],
   "sources": {
     "s1": {
-      "url": "https://en.wikipedia.org/wiki/Slava_watches"
+      "url": "https://en.wikipedia.org/wiki/Slava_watches",
+      "sha256": "6e8b468cf3deb58303ba18a82af456fc2c30431aece3d4bd243d144fe5734818"
     },
     "s2": {
       "url": "https://watch-movements-archive.com/watch-movement/slava-2428/?utm_source=openai",
-      "sha256": "52605f0314aef6ddd2e3d15b3f2fcd2f4cf7e69da52761a4b1003297de2751b3"
+      "sha256": "55b8d93f4e239743b15bcde749db9b73b60b7ee7c2e89bc26d95fa34db169c14"
     },
     "s3": {
       "url": "https://sovietaly.it/en/history-of-slava-the-second-moscow-watch-factory/?utm_source=openai",
@@ -143,7 +125,7 @@
     },
     "s4": {
       "url": "https://slava.su/en?utm_source=openai",
-      "sha256": "3ff0c81a221663f93ecc03254f16ec04fcd81f9168e55fad2c156c48298995f7"
+      "sha256": "6b772acfc20a0a0499854cf246cfd2cef9ae0c67e69d6da34121e83b04b36462"
     }
   }
 }
