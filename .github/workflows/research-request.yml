@@ -66,6 +66,10 @@ jobs:
           else
             python3 scripts/draft_resources.py --limit 1 --topic "$REQUESTED_TOPIC"
           fi
+      - name: Find an explicitly requested reusable photo candidate
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python3 scripts/find_commons_image.py
       - name: Save research and draft results
         if: always()
         run: |

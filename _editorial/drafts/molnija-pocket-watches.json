@@ -106,7 +106,8 @@
       ]
     }
   ],
-  "sources": {
+  "sources": {},
+  "previous_sources": {
     "s1": {
       "url": "https://molnija.shop/en/about/?utm_source=openai",
       "sha256": "6e30560498c09e7a5cb5b9d72228c86988fee42a77a3574d8cb52e6a33716cd1"
@@ -119,5 +120,6 @@
       "url": "https://en.wikipedia.org/wiki/Molnija?utm_source=openai",
       "sha256": "a8828c7dae9faefe70bfc67181edeaf444531968455e3f453369c460c85dc683"
     }
-  }
+  },
+  "research_note": "Fresh source review requested. The draft omits exact first-pocket-watch year, precise Swiss calibre genealogy, awards, market-value claims and present-day full-cycle manufacturing assertions."
 }
