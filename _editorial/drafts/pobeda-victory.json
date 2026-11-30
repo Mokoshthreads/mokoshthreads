@@ -112,7 +112,8 @@
       ]
     }
   ],
-  "sources": {
+  "sources": {},
+  "previous_sources": {
     "s1": {
       "url": "https://watchvaulthistory.com/objects/pobeda?utm_source=openai",
       "sha256": "4ce61d5ce77c2c6c5ee91d6767bb6addbbd362e414c134d2b3ac2ad807253a65"
@@ -129,5 +130,6 @@
       "url": "https://sovietwatchmuseum.com/catalogs?utm_source=openai",
       "sha256": "3e8cd5ade05f79e7355a3b782cc66a650d1b29368b99cd3e8d7421137fbdf848"
     }
-  }
+  },
+  "research_note": "Fresh full-text research requested. Unsupported personal naming anecdotes, exact first-release month and direct modern Raketa movement-lineage claims are omitted."
 }
