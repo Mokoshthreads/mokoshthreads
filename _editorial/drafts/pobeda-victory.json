@@ -16,7 +16,7 @@
             "text": "The watch’s post-war introduction is commonly dated to 1946. The history includes development work at Penza and subsequent production at other factories, so the beginning should not be reduced to one factory name printed on every later example. The useful distinction is between the introduction of the watch, the design of its movement and the manufacturing histories of the individual examples that followed.",
             "source_ids": [
               "s1",
-              "s3"
+              "s2"
             ]
           }
         ]
@@ -27,14 +27,14 @@
           {
             "text": "The movement history connects Pobeda with the French manufacturer Lip. Historical and technical accounts link the Soviet K-26 movement with the Lip R-26 design. This connection belongs to the story of industrial exchange and the development of Soviet watch production. It is more precise to discuss the movement and its development than to treat the name Pobeda as the name of a factory.",
             "source_ids": [
-              "s1"
+              "s1",
+              "s2"
             ]
           },
           {
             "text": "A movement is the mechanism inside the watch: it stores energy and controls the motion of the hands. The familiar K-26 belongs to a hand-wound mechanical tradition, in which the wearer supplies energy by winding the crown. Its designation identifies a mechanism or movement family, rather than proving when a particular dial, case and movement were brought together as a complete watch.",
             "source_ids": [
-              "s1",
-              "s3"
+              "s1"
             ]
           }
         ]
@@ -46,7 +46,7 @@
             "text": "Pobeda is associated with more than one Soviet manufacturer. Accounts of production include Penza, the First Moscow Watch Factory, Petrodvorets and the Maslennikov factory. The same name can therefore appear in discussions of different industrial sites and periods. A history of one factory provides part of the story, but it cannot automatically explain every watch with Pobeda on its dial.",
             "source_ids": [
               "s1",
-              "s3"
+              "s2"
             ]
           },
           {
@@ -69,7 +69,8 @@
           {
             "text": "The wording on the dial, the layout of the hands and the shape of the case can all help guide a comparison. Record what is actually visible before assigning a history to it. A catalogue, a documented collection example or a movement reference can then help establish which details belong together. One familiar name on the dial is only the beginning of that investigation.",
             "source_ids": [
-              "s1"
+              "s1",
+              "s4"
             ]
           }
         ]
@@ -86,7 +87,7 @@
           {
             "text": "For a surviving example, historical design and present condition answer different questions. Ask which movement is fitted, what servicing is documented, whether the hands and winding work properly, and what is known about replacement parts. A watch can be interesting for its history without its present performance being established by that history. The condition of the particular mechanism still needs to be checked.",
             "source_ids": [
-              "s1"
+              "s4"
             ]
           }
         ]
@@ -97,14 +98,13 @@
           {
             "text": "A useful starting point is to distinguish three names: the brand or inscription on the dial, the factory associated with the watch and the movement inside it. Those details may connect, but they are not interchangeable. Photographs of the actual example and a clear record of its markings provide a firmer basis for research than a general account of a similar-looking watch.",
             "source_ids": [
-              "s1",
-              "s2"
+              "s1"
             ]
           },
           {
             "text": "The photograph in this article shows a Pobeda from the Mokosh Threads catalogue. It illustrates a surviving example, rather than an archival image of the first post-war watch or proof of every production stage discussed here. The broader story brings together a victory name, a French design connection, Soviet manufacturing and ordinary timekeeping. Understanding those parts separately makes their relationship easier to see.",
             "source_ids": [
-              "s3"
+              "s4"
             ]
           }
         ]
@@ -112,33 +112,23 @@
     ],
     "concerns": []
   },
-  "issues": [
-    {
-      "claim": "Final technical and history cross-check",
-      "reason": "Strengthen the reference set with the technical register and collector history, rather than relying on the general Watch Vault History summary. New URLs are leads until actually fetched.",
-      "evidence_needed": "Re-fetch the listed sources and review the prepared article against their actual text.",
-      "source_urls": [
-        "https://en.wikipedia.org/wiki/Pobeda_%28watch%29?utm_source=openai",
-        "https://urss.watch/2020/08/20/truc/?utm_source=openai",
-        "https://ranfft.org/manufacturer/242-Pobeda",
-        "https://mroatman.wixsite.com/watches-of-the-ussr/pobeda"
-      ]
-    }
-  ],
+  "issues": [],
   "sources": {
     "s1": {
       "url": "https://en.wikipedia.org/wiki/Pobeda_%28watch%29?utm_source=openai",
-      "sha256": "cf4ac07683d3ff6fc7a6ed75d30a29d651c7ea0f5b1f94d3db7d2ada232edb55"
+      "sha256": "ca091c5c1088d0c1c99342e1940133e2c8ee7b35c0b672af7ec92e4c0bc97c76"
     },
     "s2": {
       "url": "https://urss.watch/2020/08/20/truc/?utm_source=openai",
       "sha256": "d2f19401be3a5b0c482c423c12d4232bd69af5db188934c8473e048d272349ca"
     },
-    "s4": {
-      "url": "https://ranfft.org/manufacturer/242-Pobeda"
+    "s3": {
+      "url": "https://ranfft.org/manufacturer/242-Pobeda",
+      "sha256": "7c693d81597ec6a57842e399ae949e73efc3d480cf7b5878d46c44d3bb1c5190"
     },
-    "s5": {
-      "url": "https://mroatman.wixsite.com/watches-of-the-ussr/pobeda"
+    "s4": {
+      "url": "https://mroatman.wixsite.com/watches-of-the-ussr/pobeda",
+      "sha256": "9fac441edfa85746b2a7af2cd0979ab4378ecae29799d7d643712345d2916fbb"
     }
   }
 }
