@@ -9,15 +9,13 @@
           {
             "text": "Poljot is closely associated with the First Moscow Watch Factory, but the two names describe different parts of the story. The factory began producing watches in 1930; the Poljot name came later. Keeping that distinction in view helps explain why watches connected with the same manufacturing history can carry different names on their dials and belong to different periods of Soviet watchmaking.",
             "source_ids": [
-              "s2",
-              "s1"
+              "s3"
             ]
           },
           {
             "text": "The factory’s establishment formed part of the Soviet effort to build a domestic watch industry. Its early equipment and technical foundations were connected with the American Dueber-Hampden enterprise in Canton, Ohio. The purchase of machinery and the involvement of American specialists gave the new operation a starting point from which to develop production in Moscow. This was an industrial transfer, rather than the launch of the later Poljot brand.",
             "source_ids": [
-              "s1",
-              "s2"
+              "s3"
             ]
           }
         ]
@@ -28,13 +26,14 @@
           {
             "text": "The Dueber-Hampden connection is important because producing watches requires more than assembling a finished case and dial. Machinery, tooling and knowledge of movement manufacture were needed to create a working production system. Accounts of the factory’s beginnings describe American technicians helping train Soviet workers. The result was a new manufacturing operation built around transferred equipment and the people learning to use it.",
             "source_ids": [
-              "s2"
+              "s3",
+              "s1"
             ]
           },
           {
             "text": "The factory’s early history is also associated with the Kirov name. For a collector, an earlier factory name or marking should be understood in its own period, rather than automatically described as a Poljot-branded watch. The manufacturing history connects these objects, while the inscription on an individual piece remains evidence about that particular watch. A shared factory history does not make all the names interchangeable.",
             "source_ids": [
-              "s2"
+              "s3"
             ]
           }
         ]
@@ -45,14 +44,13 @@
           {
             "text": "The Second World War disrupted the factory’s operations. Historical accounts describe evacuation to Zlatoust as German forces approached Moscow, followed by renewed watch production in Moscow during the wartime and post-war period. It is useful to distinguish the evacuation of an industrial operation from the later history of the Moscow factory, rather than treating every subsequent development as a simple return of the same equipment and workforce.",
             "source_ids": [
-              "s1",
-              "s2"
+              "s1"
             ]
           },
           {
             "text": "Post-war production expanded the factory’s place in Soviet wristwatch manufacturing. The Pobeda name belongs within that wider history, alongside other watches produced for different purposes. A brand name alone does not identify the factory that made every example carrying it. When tracing an individual watch, the movement, markings and period documentation are more useful than assuming that one familiar name identifies a single manufacturer throughout its history.",
             "source_ids": [
-              "s2"
+              "s1"
             ]
           }
         ]
@@ -63,13 +61,13 @@
           {
             "text": "The factory’s best-known connection with spaceflight is the Sturmanskie watch associated with Yuri Gagarin’s flight in 1961. This is a link to a particular watch family and event. It is worth keeping the historical name clear when describing the watch, rather than automatically applying a later name to every object connected with the factory’s earlier achievements.",
             "source_ids": [
-              "s2"
+              "s3"
             ]
           },
           {
             "text": "The Poljot brand, commonly translated as flight, was adopted in 1964. The name places the watches within the atmosphere of the Soviet space age, while the factory’s industrial history reaches further back. Factory founding, a famous flight and the adoption of a brand name are therefore separate milestones. Keeping their dates and meanings distinct makes the chronology easier to follow.",
             "source_ids": [
-              "s2"
+              "s3"
             ]
           }
         ]
@@ -80,13 +78,15 @@
           {
             "text": "Chronographs became an important part of Poljot’s identity. A chronograph is a watch with a mechanism for timing an interval, in addition to showing the time of day. It is not simply another word for a particularly accurate watch. This distinction helps explain why a chronograph’s extra hands and controls have a functional role, rather than being decoration alone.",
             "source_ids": [
-              "s3"
+              "s3",
+              "s2"
             ]
           },
           {
             "text": "The hand-wound 3133 is one of the movements most closely associated with later Poljot chronographs. Its history is connected with the Swiss Valjoux 7734 design and production equipment. That connection belongs to a different chapter from the factory’s original American machinery. The movement’s calibre number identifies a mechanism; it does not establish the age, condition or originality of every watch in which an example is found.",
             "source_ids": [
-              "s3"
+              "s3",
+              "s2"
             ]
           }
         ]
@@ -97,13 +97,13 @@
           {
             "text": "For a vintage watch, begin with the actual example rather than a broad claim about the brand. Ask which movement is fitted, what the dial and case markings show, whether the watch has been serviced, and which components may have been replaced. A recognisable name gives a starting point for research, but it cannot supply the service history of a watch that has changed hands over many years.",
             "source_ids": [
-              "s2"
+              "s1"
             ]
           },
           {
             "text": "The First Moscow factory’s history connects several different subjects: the transfer of American equipment, the building of Soviet watch production, the space-age identity of Poljot and the development of mechanical chronographs. The photographs here show Poljot watches from the Mokosh Threads catalogue. They illustrate the brand’s appearance in the collection, rather than documenting the exact spaceflight watch or every movement and model discussed in this history.",
             "source_ids": [
-              "s2"
+              "s3"
             ]
           }
         ]
@@ -113,31 +113,26 @@
   },
   "issues": [
     {
-      "claim": "Editorial source-quality cross-check",
-      "reason": "Replace reliance on the commercial factory-history summary with dedicated history and calibre references before final approval. New URLs are research leads until actually retrieved.",
-      "evidence_needed": "Re-fetch independent watch references and review the prepared article against their full text.",
+      "claim": "The Poljot brand, commonly translated as flight, was adopted in 1964.",
+      "reason": "The sources indicate that the Poljot brand was established in 1961 ('The Poljot brand was established in 1961 in the soviet union', s3-p3), not 1964. No direct evidence for the 1964 date is found in the supplied sources.",
+      "evidence_needed": "Specific documentation or reputable historical references for the date the Poljot brand was officially adopted (particularly if it was 1964, contradicting the 1961 date in the source).",
       "source_urls": [
-        "https://en.wikipedia.org/wiki/Dueber-Hampden_Watch_Company?utm_source=openai",
-        "https://wiki.grail-watch.com/index.php/Poljot_3133?utm_source=openai",
-        "https://www.watch-wiki.net/doku.php?id=poljot",
-        "https://calibercorner.com/poljot-caliber-3133/"
+        "https://www.watch-wiki.net/doku.php?id=poljot"
       ]
     }
   ],
   "sources": {
     "s1": {
       "url": "https://en.wikipedia.org/wiki/Dueber-Hampden_Watch_Company?utm_source=openai",
-      "sha256": "2737abfdcc97a4c48369aa5bdbb2fe4ca1d9be29faf7011db47bf127ff76fd0f"
+      "sha256": "478ccca818206ff2a77043f83dc4dbc01d9fc9b02b0e18147532f6fcae37599a"
+    },
+    "s2": {
+      "url": "https://wiki.grail-watch.com/index.php/Poljot_3133?utm_source=openai",
+      "sha256": "7a500da314fbec3356f0b8bcbc382668e393da945577d6d55743f8ae4952ef6e"
     },
     "s3": {
-      "url": "https://wiki.grail-watch.com/index.php/Poljot_3133?utm_source=openai",
-      "sha256": "1ce5b8a7aa8f52148fff71576e947fc50d5d7fe53d526334761825f8926de0d5"
-    },
-    "s4": {
-      "url": "https://www.watch-wiki.net/doku.php?id=poljot"
-    },
-    "s5": {
-      "url": "https://calibercorner.com/poljot-caliber-3133/"
+      "url": "https://www.watch-wiki.net/doku.php?id=poljot",
+      "sha256": "abedd7f92b8f971d6822dc0a5742955f336854668f9854efe2c49f7fec00fc32"
     }
   }
 }
