@@ -116,11 +116,22 @@
     ],
     "concerns": []
   },
-  "issues": [],
+  "issues": [
+    {
+      "claim": "Final chronology source cross-check",
+      "reason": "Replace reliance on the marketplace summary with a historical reference; the actual movement archive and Slava catalogue/archive sources remain available.",
+      "evidence_needed": "Re-fetch and review the factory-origin and brand chronology against the replacement historical reference.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Slava_watches",
+        "https://watch-movements-archive.com/watch-movement/slava-2428/?utm_source=openai",
+        "https://sovietaly.it/en/history-of-slava-the-second-moscow-watch-factory/?utm_source=openai",
+        "https://slava.su/en?utm_source=openai"
+      ]
+    }
+  ],
   "sources": {
     "s1": {
-      "url": "https://www.watchtraderhub.com/brands/slava?utm_source=openai",
-      "sha256": "1d7d75cb17e82bc93a0c714b303991932135e4a5902dad6d2bef490ffa2ea840"
+      "url": "https://en.wikipedia.org/wiki/Slava_watches"
     },
     "s2": {
       "url": "https://watch-movements-archive.com/watch-movement/slava-2428/?utm_source=openai",
