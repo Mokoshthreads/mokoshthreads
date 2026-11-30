@@ -127,7 +127,8 @@
       ]
     }
   ],
-  "sources": {
+  "sources": {},
+  "previous_sources": {
     "s1": {
       "url": "https://slava.su/spravochnaja-informatsija-en/en-istoricheskie-katalogi-chasov-slava/catalog-watches-slava-1977/?utm_source=openai",
       "sha256": "3b5a577e8686484ccf52520e3fb315ffc8ccb20b9424580a67f24607907b955a"
@@ -148,5 +149,6 @@
       "url": "https://slava.su/spravochnaja-informatsija-en/en-istoricheskie-katalogi-chasov-slava/catalog-of-mechanical-watches-slava-1990-en/?utm_source=openai",
       "sha256": "caa97d5493a1c60f477eca59cc2dc947b514941998079e90da738df4ff383094"
     }
-  }
+  },
+  "research_note": "Fresh full-text research requested for an expanded article. The unsupported exclusive-civilian claim and numerical export/award claims are omitted."
 }
