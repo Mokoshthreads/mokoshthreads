@@ -112,7 +112,19 @@
     ],
     "concerns": []
   },
-  "issues": [],
+  "issues": [
+    {
+      "claim": "Final technical and history cross-check",
+      "reason": "Strengthen the reference set with the technical register and collector history, rather than relying on the general Watch Vault History summary. New URLs are leads until actually fetched.",
+      "evidence_needed": "Re-fetch the listed sources and review the prepared article against their actual text.",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Pobeda_%28watch%29?utm_source=openai",
+        "https://urss.watch/2020/08/20/truc/?utm_source=openai",
+        "https://ranfft.org/manufacturer/242-Pobeda",
+        "https://mroatman.wixsite.com/watches-of-the-ussr/pobeda"
+      ]
+    }
+  ],
   "sources": {
     "s1": {
       "url": "https://en.wikipedia.org/wiki/Pobeda_%28watch%29?utm_source=openai",
@@ -122,9 +134,11 @@
       "url": "https://urss.watch/2020/08/20/truc/?utm_source=openai",
       "sha256": "d2f19401be3a5b0c482c423c12d4232bd69af5db188934c8473e048d272349ca"
     },
-    "s3": {
-      "url": "https://watchvaulthistory.com/objects/pobeda?utm_source=openai",
-      "sha256": "c0069bbde1eb865c580d5aed2079197fcd85c120c52bd387d8e431201b54fc9c"
+    "s4": {
+      "url": "https://ranfft.org/manufacturer/242-Pobeda"
+    },
+    "s5": {
+      "url": "https://mroatman.wixsite.com/watches-of-the-ussr/pobeda"
     }
   }
 }
