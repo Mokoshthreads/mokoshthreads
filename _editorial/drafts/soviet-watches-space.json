@@ -15,6 +15,7 @@
           {
             "text": "The Soviet space programme produced milestones that became part of watchmaking history. Yuri Gagarin’s orbital flight in 1961 and Alexei Leonov’s spacewalk in 1965 are established events. Identifying a watch associated with either event is a separate question. Mission histories can establish what happened in space without identifying a wristwatch, while a manufacturer’s history may concentrate on the brand’s connection with the achievement.",
             "source_ids": [
+              "s3",
               "s2"
             ]
           },
@@ -44,7 +45,8 @@
           {
             "text": "The name Vostok needs similar care. It identifies Gagarin’s spacecraft and mission, but it is also familiar as a watch brand associated with Chistopol. Seeing the same word in both settings does not establish that a Vostok-branded watch was Gagarin’s wristwatch. The conventional Sturmanskie attribution belongs to a different factory history. The spacecraft name, watch name and manufacturer should therefore be recorded separately.",
             "source_ids": [
-              "s1"
+              "s1",
+              "s3"
             ]
           }
         ]
@@ -53,21 +55,22 @@
         "heading": "1965: Leonov, Strela and the limits of a familiar claim",
         "paragraphs": [
           {
-            "text": "On 18 March 1965, Alexei Leonov made the first spacewalk during the Voskhod 2 mission. The event is documented in space-agency histories. Watch literature frequently associates Leonov with a Strela chronograph. A chronograph adds a stopwatch function to ordinary timekeeping: it can measure an interval without requiring the wearer to stop or reset the main time display.",
+            "text": "On 18 March 1965, Alexei Leonov made the first spacewalk during the Voskhod 2 mission. The event belongs to the documented mission history. Watch literature frequently associates Leonov with a Strela chronograph. A chronograph adds a stopwatch function to ordinary timekeeping: it can measure an interval without requiring the wearer to stop or reset the main time display.",
             "source_ids": [
-              "s1"
+              "s2",
+              "s3"
             ]
           },
           {
             "text": "The stronger claim that a particular Strela was worn outside the spacecraft needs more specific evidence than a general association with Leonov. A source should establish the object, the mission and the phase of the mission being described. Being carried aboard a spacecraft, being worn inside its cabin and being exposed during a spacewalk are three different claims. One should not be substituted for another.",
             "source_ids": [
-              "s1"
+              "s2",
+              "s3"
             ]
           },
           {
             "text": "For that reason, this article treats the Strela connection as a commonly reported watch-history attribution rather than presenting a specific surviving watch as conclusively identified spacewalk equipment. A photograph of a similar chronograph illustrates the type, but cannot establish that it crossed the airlock with Leonov. A modern Strela also needs its own description; a shared name does not make it the original flight instrument.",
             "source_ids": [
-              "s1",
               "s2"
             ]
           }
@@ -115,8 +118,7 @@
           {
             "text": "A useful article or sale listing should therefore name its event precisely. Is it discussing a training photograph, an orbital mission, an extravehicular activity or a later commemorative edition? Once that question is clear, the reader can look for the corresponding flight record, photograph, collection entry or manufacturer account. Without it, the phrase space watch can conceal more than it explains.",
             "source_ids": [
-              "s2",
-              "s1"
+              "s2"
             ]
           }
         ]
@@ -133,7 +135,7 @@
           {
             "text": "Manufacturer histories are valuable for understanding what a brand claims about its own past. They should be identified as manufacturer accounts, especially when a modern watch is being promoted through a historic event. Independent technical and collector references can help explain movements and model families. Neither kind of source should silently replace the object-level evidence needed for a specific claim of flight use.",
             "source_ids": [
-              "s1",
+              "s3",
               "s2"
             ]
           },
@@ -163,7 +165,6 @@
           {
             "text": "The most rewarding version of this history keeps its different layers visible: the achievements of the space programme, the factories and watches associated with them, and the later stories built around those associations. Gagarin and Leonov remain central figures. Understanding exactly what a source establishes about their watches makes that history clearer, and gives collectors better questions to ask of the next space-themed dial they encounter.",
             "source_ids": [
-              "s1",
               "s2"
             ]
           }
@@ -175,32 +176,20 @@
   "issues": [],
   "sources": {
     "s1": {
-      "url": "https://science.nasa.gov/mission/vostok-1/"
+      "url": "https://sturmanskie.com/",
+      "sha256": "e090dbb898a3a5f58b2be5c83f08de12b6a9b54647d31cf63ac243330308eb80"
     },
     "s2": {
-      "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Alexei_Leonov_first_man_to_walk_in_space"
+      "url": "https://univaque-watches.com/soviet-space-watches-complete/",
+      "sha256": "d872576a4e5c2409cee144dc6c1bf353975715219deef768dede0ba1c6d5f6f0"
     },
     "s3": {
-      "url": "https://www.nasa.gov/mission/apollo-soyuz-test-project/"
+      "url": "https://www.watch-wiki.net/doku.php?id=poljot",
+      "sha256": "726b664024f86ca88895b624bc62ceb30b616f6e7b78a727cc8d63ce6d70007b"
     },
     "s4": {
-      "url": "https://www.nasa.gov/history/55-years-ago-the-first-spacewalk/"
-    },
-    "s5": {
-      "url": "https://sturmanskie.com/",
-      "sha256": "05d0a758ae18193666bf8e0d1194de3dbe6fba7e9d56f6c37ab7cd7437a09885"
-    },
-    "s6": {
-      "url": "https://univaque-watches.com/soviet-space-watches-complete/",
-      "sha256": "db6aab177c9b480fe2e400904d91409b5973cb593aae74b083f1ed8c7c44ba74"
-    },
-    "s7": {
-      "url": "https://www.watch-wiki.net/doku.php?id=poljot",
-      "sha256": "5a5f5a1abbe001ed34ffb0f3a4f193c0a0d037121a12611a833604429e2c9779"
-    },
-    "s8": {
       "url": "https://monochrome-watches.com/5-things-ive-learned-when-visiting-raketa-a-russian-manufacture-and-how-different-it-is-from-switzerland/",
-      "sha256": "9da69f827dfe43728139bc76675bc0d5360c3576a0942012b7b4e13471652b7e"
+      "sha256": "29160152d616d77748c4b81d4adbcb40fcab49c3ce5244186f3839d032e973be"
     }
   }
 }
