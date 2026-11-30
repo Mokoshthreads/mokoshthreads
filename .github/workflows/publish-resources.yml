@@ -1,9 +1,14 @@
 name: Publish scheduled Resources articles
 
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-resources.yml']
   schedule:
     # Monday, 12:00 noon Malaysia/Singapore time (UTC+8).
     - cron: '0 4 * * 1'
+    # Off-hour recovery checks on Monday, 12:17–18:17 UTC+8.
+    - cron: '17 4-10 * * 1'
   workflow_dispatch:
 
 permissions:
@@ -42,14 +47,30 @@ jobs:
           git add resources/ _editorial/
           git commit -m 'Publish scheduled Resources articles'
           git push origin HEAD:main
-      # A GITHUB_TOKEN commit does not automatically trigger a Pages build.
-      # Explicitly request one using the existing branch-based Pages setup.
-      # Also run on no-op/manual retries, so a failed build request can be retried
-      # after its publication metadata has already been committed.
-      - name: Request GitHub Pages build
+      # Token-authored publication commits need an explicit Pages build.
+      # Retry checks also recover a missing/failed build without rebuilding an
+      # already built (or currently building) commit on every no-op check.
+      - name: Ensure the published commit has a GitHub Pages build
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          RELEASE_CHANGED: ${{ steps.release.outputs.changed }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          REQUEST_BUILD=false
+          if [ "$RELEASE_CHANGED" = 'true' ] || [ "$EVENT_NAME" = 'workflow_dispatch' ]; then
+            REQUEST_BUILD=true
+          else
+            gh api "repos/${GITHUB_REPOSITORY}/pages/builds/latest" > "$RUNNER_TEMP/pages-latest.json"
+            read -r PAGES_COMMIT PAGES_STATUS < <(python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); print(d.get("commit", "unknown"), d.get("status", "unknown"))' "$RUNNER_TEMP/pages-latest.json")
+            if [ "$PAGES_COMMIT" != "$(git rev-parse HEAD)" ] || [ "$PAGES_STATUS" = 'errored' ]; then
+              REQUEST_BUILD=true
+            fi
+          fi
+          if [ "$REQUEST_BUILD" = 'true' ]; then
+            gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
+          else
+            echo 'This commit already has a successful or active Pages build.'
+          fi
       - name: Notify Telegram if publishing fails
         if: failure()
         env:

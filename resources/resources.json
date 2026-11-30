@@ -163,7 +163,7 @@
         "watch history",
         "buying guide"
       ],
-      "featured": true,
+      "featured": false,
       "published": true,
       "readyToPublish": false,
       "series": "weekly-editorial",
@@ -188,9 +188,9 @@
         "Big Zero",
         "24-hour watches"
       ],
-      "featured": false,
-      "published": false,
-      "readyToPublish": true,
+      "featured": true,
+      "published": true,
+      "readyToPublish": false,
       "series": "weekly-editorial",
       "seriesOrder": 2,
       "publishAt": "2026-11-30T12:00:00+08:00"
