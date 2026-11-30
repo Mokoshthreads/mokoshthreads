@@ -210,7 +210,7 @@
       ],
       "featured": false,
       "published": false,
-      "readyToPublish": false,
+      "readyToPublish": true,
       "series": "weekly-editorial",
       "seriesOrder": 3,
       "publishAt": "2026-12-07T12:00:00+08:00"

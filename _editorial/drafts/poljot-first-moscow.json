@@ -26,8 +26,7 @@
           {
             "text": "The Dueber-Hampden connection is important because producing watches requires more than assembling a finished case and dial. Machinery, tooling and knowledge of movement manufacture were needed to create a working production system. Accounts of the factory’s beginnings describe American technicians helping train Soviet workers. The result was a new manufacturing operation built around transferred equipment and the people learning to use it.",
             "source_ids": [
-              "s3",
-              "s1"
+              "s3"
             ]
           },
           {
@@ -50,7 +49,7 @@
           {
             "text": "Post-war production expanded the factory’s place in Soviet wristwatch manufacturing. The Pobeda name belongs within that wider history, alongside other watches produced for different purposes. A brand name alone does not identify the factory that made every example carrying it. When tracing an individual watch, the movement, markings and period documentation are more useful than assuming that one familiar name identifies a single manufacturer throughout its history.",
             "source_ids": [
-              "s1"
+              "s3"
             ]
           }
         ]
@@ -65,7 +64,7 @@
             ]
           },
           {
-            "text": "The Poljot brand, commonly translated as flight, was adopted in 1964. The name places the watches within the atmosphere of the Soviet space age, while the factory’s industrial history reaches further back. Factory founding, a famous flight and the adoption of a brand name are therefore separate milestones. Keeping their dates and meanings distinct makes the chronology easier to follow.",
+            "text": "During the 1960s, the Poljot name became part of the factory’s identity. Commonly translated as flight, it places these watches within the atmosphere of the Soviet space age, while the factory’s industrial history reaches further back. Factory production, a famous flight and the development of a brand name are separate parts of the chronology. The Poljot name should therefore not be treated as the factory’s original name from 1930.",
             "source_ids": [
               "s3"
             ]
@@ -85,8 +84,7 @@
           {
             "text": "The hand-wound 3133 is one of the movements most closely associated with later Poljot chronographs. Its history is connected with the Swiss Valjoux 7734 design and production equipment. That connection belongs to a different chapter from the factory’s original American machinery. The movement’s calibre number identifies a mechanism; it does not establish the age, condition or originality of every watch in which an example is found.",
             "source_ids": [
-              "s3",
-              "s2"
+              "s3"
             ]
           }
         ]
@@ -97,7 +95,7 @@
           {
             "text": "For a vintage watch, begin with the actual example rather than a broad claim about the brand. Ask which movement is fitted, what the dial and case markings show, whether the watch has been serviced, and which components may have been replaced. A recognisable name gives a starting point for research, but it cannot supply the service history of a watch that has changed hands over many years.",
             "source_ids": [
-              "s1"
+              "s3"
             ]
           },
           {
@@ -111,28 +109,19 @@
     ],
     "concerns": []
   },
-  "issues": [
-    {
-      "claim": "The Poljot brand, commonly translated as flight, was adopted in 1964.",
-      "reason": "The sources indicate that the Poljot brand was established in 1961 ('The Poljot brand was established in 1961 in the soviet union', s3-p3), not 1964. No direct evidence for the 1964 date is found in the supplied sources.",
-      "evidence_needed": "Specific documentation or reputable historical references for the date the Poljot brand was officially adopted (particularly if it was 1964, contradicting the 1961 date in the source).",
-      "source_urls": [
-        "https://www.watch-wiki.net/doku.php?id=poljot"
-      ]
-    }
-  ],
+  "issues": [],
   "sources": {
     "s1": {
       "url": "https://en.wikipedia.org/wiki/Dueber-Hampden_Watch_Company?utm_source=openai",
-      "sha256": "478ccca818206ff2a77043f83dc4dbc01d9fc9b02b0e18147532f6fcae37599a"
+      "sha256": "5411b69016b263d7c9298747d5251e561189f7a66e0e84fffb9a1d1ea827977b"
     },
     "s2": {
       "url": "https://wiki.grail-watch.com/index.php/Poljot_3133?utm_source=openai",
-      "sha256": "7a500da314fbec3356f0b8bcbc382668e393da945577d6d55743f8ae4952ef6e"
+      "sha256": "08084b9d4b1b5a5ab205220d6e44a09f40ac635eff5d4d2dc03bda78165ffae7"
     },
     "s3": {
       "url": "https://www.watch-wiki.net/doku.php?id=poljot",
-      "sha256": "abedd7f92b8f971d6822dc0a5742955f336854668f9854efe2c49f7fec00fc32"
+      "sha256": "a5a8dae8b3d923c29e1273f87ee31d7a710e5f3d687f1fd9d4497089d836b787"
     }
   }
 }
