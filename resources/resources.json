@@ -294,18 +294,21 @@
       "id": "soviet-watches-space",
       "title": "Soviet Watches and the Space Programme: Documented History and Popular Stories",
       "category": "Watch History",
-      "excerpt": "Article in preparation.",
+      "excerpt": "Gagarin, Sturmanskie, Leonov and Strela: a guide to the documented missions, reported watch connections and later commemorative designs.",
       "url": "./soviet-watches-space/",
       "image": "",
       "imageAlt": "",
       "date": "2027-01-04",
       "readingTime": 4,
-      "tags": [],
+      "tags": [
+        "Watch History"
+      ],
       "featured": false,
       "published": false,
-      "readyToPublish": false,
+      "readyToPublish": true,
       "series": "weekly-editorial",
-      "seriesOrder": 9
+      "seriesOrder": 9,
+      "publishAt": "2027-01-04T12:00:00+08:00"
     },
     {
       "id": "soviet-alarm-watches",
