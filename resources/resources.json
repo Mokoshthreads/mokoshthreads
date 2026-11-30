@@ -199,18 +199,21 @@
       "id": "poljot-first-moscow",
       "title": "Poljot and the First Moscow Watch Factory",
       "category": "Watch History",
-      "excerpt": "Article in preparation.",
+      "excerpt": "From American machinery to Soviet watch production, spaceflight and mechanical chronographs: the factory history behind the Poljot name.",
       "url": "./poljot-first-moscow/",
-      "image": "",
-      "imageAlt": "",
+      "image": "../images/watches/IMG_3680.jpg",
+      "imageAlt": "Poljot Export Dress watch from the Mokosh Threads catalogue",
       "date": "2026-12-07",
       "readingTime": 4,
-      "tags": [],
+      "tags": [
+        "Watch History"
+      ],
       "featured": false,
       "published": false,
-      "readyToPublish": false,
+      "readyToPublish": true,
       "series": "weekly-editorial",
-      "seriesOrder": 3
+      "seriesOrder": 3,
+      "publishAt": "2026-12-07T12:00:00+08:00"
     },
     {
       "id": "slava-everyday-watches",
