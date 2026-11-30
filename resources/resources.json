@@ -274,18 +274,21 @@
       "id": "molnija-pocket-watches",
       "title": "Molnija: From Pocket Watches to Collectors’ Favourites",
       "category": "Watch History",
-      "excerpt": "Article in preparation.",
+      "excerpt": "Chelyabinsk origins, the hand-wound 3602 and the difference between pocket watches and later wristwatch conversions: an introduction to collecting Molnija.",
       "url": "./molnija-pocket-watches/",
       "image": "",
       "imageAlt": "",
       "date": "2026-12-28",
       "readingTime": 4,
-      "tags": [],
+      "tags": [
+        "Watch History"
+      ],
       "featured": false,
       "published": false,
-      "readyToPublish": false,
+      "readyToPublish": true,
       "series": "weekly-editorial",
-      "seriesOrder": 7
+      "seriesOrder": 7,
+      "publishAt": "2026-12-28T12:00:00+08:00"
     },
     {
       "id": "soviet-watches-space",
