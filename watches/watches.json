@@ -1,4 +1,32 @@
 [
+   {
+     "id": "1",
+    "name": "Komandirskie Commandos Black Gold",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Sleek Russian state crest eagle intertwined with the Commando word. A true Commando's watch.",
+    "image": "../images/watches/IMG_7954.jpg"
+  },
+   {
+     "id": "2",
+    "name": "Komandirskie Long-range Aviation Radar",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Long-range aviation of the Russian military themed dial. A pride of the military.",
+    "image": "../images/watches/IMG_7963.jpg"
+  },
   {
      "id": "vostok-komandirskie-Tank-Gold-01",
     "name": "Komandirskie Tank Classic",
@@ -12,20 +40,6 @@
     "condition": "Working, with light scratches on acrylic.",
     "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
     "image": "../images/watches/tank_classic1.jpg"
-  },
- {
-     "id": "1",
-    "name": "Komandirskie Commandos Black Gold",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Sleek Russian state crest eagle intertwined with the Commando word. A true Commando's watch.",
-    "image": "../images/watches/IMG_7954.jpg"
   },
  {
      "id": "vostok-hovercraft-blue",
