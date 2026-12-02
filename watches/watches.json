@@ -658,6 +658,20 @@
     "description": "Shiny, sharp, blue. Unexpectedly striking in the skies.",
     "image": "../images/watches/airforce_shiny.jpg"
   },
+    {
+    "id": "48",
+    "name": "Komandirskie Zakaz Mo USSR White",
+    "brand": "Vostok",
+    "era": "1980s",
+    "type": "Limited Edition",
+    "price": 110,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Ordered by the Soviet Army and given to only soldiers.",
+    "image": "../images/watches/IMG_7961.jpg"
+  },
      {
      "id": "zarya-red-gold-01",
     "name": "Red Gold",
