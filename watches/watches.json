@@ -1,11 +1,25 @@
 [
  {
+     "id": "1",
+    "name": "Komandirskie Commandos Black Gold",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Sleek Russian state crest eagle intertwined with the Commando word. A true Commando's watch.",
+    "image": "../images/watches/IMG_7954.jpg"
+  },
+ {
      "id": "vostok-hovercraft-blue",
     "name": "Komandirskie Hovercraft Blue",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
-    "price": 110,
+    "price": 100,
     "priceRange": "$81-120",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
