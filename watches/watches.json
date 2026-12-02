@@ -672,20 +672,6 @@
     "description": "Minimalist Soviet vintage with a bold red dial & gold-plated case. By Penza Watch Factory.",
     "image": "../images/watches/IMG_3601.jpg"
   } ,
-     {
-   "id": "slava-moscow-01",
-    "name": "Moscow",
-    "brand": "Slava",
-    "era": "1980s",
-    "type": "Collector classic",
-    "price": 120,
-    "priceRange": "$120+",
-    "movement": "Manual Slava 2414/2427",
-    "caseShape": "Round",
-    "condition": "Working, with light scratches on acrylic.",
-    "description": "A tribute to Moscow's timeless skyline, this Slava captures the spirit of a city etched in steel and memory.",
-    "image": "../images/watches/IMG_3690.jpg"
-  } ,
    {
    "id": "raketa-tv-case-01",
     "name": "TV Case White",
@@ -741,20 +727,6 @@
     "condition": "Working, with light scratches on the acrylic.",
     "description": "A mechnaical Soviet classic - simple, honest, enduring. With Cyrillic date function",
     "image": "../images/watches/IMG_3719.jpg"
-  },
-  {
-     "id": "vostok-komandirskie-submarine-tropical-01",
-    "name": "Komandirskie Submarine Tropical",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Working - with crack on acrylic.",
-    "description": "A Soviet submarine watch that aged like the ocean it was meant for.",
-    "image": "../images/watches/IMG_3721.jpg"
   },
        {
    "id": "zim-franken-01",
@@ -2028,5 +2000,35 @@
     "description": "Ordered by the Soviet Military.",
        "sold": true,
     "image": "../images/watches/zakaz_black.jpg"
+  },
+   {
+   "id": "slava-moscow-01",
+    "name": "Moscow",
+    "brand": "Slava",
+    "era": "1980s",
+    "type": "Collector classic",
+    "price": 120,
+    "priceRange": "$120+",
+    "movement": "Manual Slava 2414/2427",
+    "caseShape": "Round",
+    "condition": "Working, with light scratches on acrylic.",
+    "description": "A tribute to Moscow's timeless skyline, this Slava captures the spirit of a city etched in steel and memory.",
+          "sold": true,
+    "image": "../images/watches/IMG_3690.jpg"
+  },
+   {
+     "id": "vostok-komandirskie-submarine-tropical-01",
+    "name": "Komandirskie Submarine Tropical",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Working - with crack on acrylic.",
+    "description": "A Soviet submarine watch that aged like the ocean it was meant for.",
+        "sold": true,
+    "image": "../images/watches/IMG_3721.jpg"
   }
 ]
