@@ -193,7 +193,7 @@
     "caseShape": "Round",
     "condition": "Great working condition.",
     "description": "Limited edition release in 1993 to commemorate one of Russia's most successful football club.",
-    "image": "../images/watches/IMG_7971.jpg"
+    "image": "../images/watches/IMG_7973.jpg"
   },
     {
      "id": "15",
@@ -362,6 +362,49 @@
     "condition": "In good working condition. New acrylic glass.",
     "description": "A tank dial with the Russian state crest and Order of the Saint George ribbon for military valor.",
     "image": "../images/watches/IMG_7956.jpg"
+  },
+   {
+    "id": "27",
+    "name": "Komandirskie Commandos",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Collector classic",
+    "type": "Military style",
+    "price": 75,
+    "priceRange": "$31–80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Good - with scratches on acrylic, & natural aging on bezel",
+    "description": "An export market focused Vostok watch to meet Western aesthetics.",
+    "image": "../images/watches/IMG_3821.jpeg"
+   },
+    {
+    "id": "28",
+    "name": "Komandirskie Gold",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 75,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Good",
+    "description": "Simple and elegant. Showcases the simplicity and endurance of Russian-made product.",
+    "image": "../images/watches/plain_gold.jpg"
+  },
+    {
+    "id": "29",
+    "name": "Komandirskie Paratrooper Gold",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Collector classic",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Soviet airborne identity on the wrist.",
+    "image": "../images/watches/paratrooper_gold.jpg"
   },
  {
      "id": "vostok-hovercraft-blue",
@@ -574,21 +617,6 @@
     "image": "../images/watches/tank_goldstar.jpg"
   },
   {
-    "id": "vostok-komandirskie-commandos-01",
-    "name": "Komandirskie Commandos",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Collector classic",
-    "type": "Military style",
-    "price": 75,
-    "priceRange": "$31–80",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Good - with scratches on acrylic, & natural aging on bezel",
-    "description": "An export market focused Vostok watch to meet Western aesthetics.",
-    "image": "../images/watches/IMG_3821.jpeg"
-   },
-  {
      "id": "vostok-komandirskie-Zakaz",
     "name": "Komandirskie Zakaz Mo USSR Black",
     "brand": "Vostok",
@@ -601,34 +629,6 @@
     "condition": "Great working condition.",
     "description": "Ordered by the Soviet Military.",
     "image": "../images/watches/zakaz_black.jpg"
-  },
-  {
-    "id": "vostok-komandirskie-01",
-    "name": "Komandirskie Paratrooper Gold",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Collector classic",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Soviet airborne identity on the wrist.",
-    "image": "../images/watches/paratrooper_gold.jpg"
-  },
-    {
-    "id": "vostok-komandirskie-plain-gold",
-    "name": "Komandirskie Gold",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 75,
-    "priceRange": "$31-80",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Good",
-    "description": "Simple and elegant. Showcases the simplicity and endurance of Russian-made product.",
-    "image": "../images/watches/plain_gold.jpg"
   },
   {
      "id": "poljot-russianimperator",
