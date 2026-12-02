@@ -322,20 +322,6 @@
     "description": "An export market focused Vostok watch to meet Western aesthetics.",
     "image": "../images/watches/IMG_3821.jpeg"
    },
-  {
-     "id": "vostok-komandirskie-Black-Red-Star-02",
-    "name": "Komandirskie Black Red Star",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 85,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "When Vostok starts speaking loudly, this is what it looked like.",
-    "image": "../images/watches/black_star1.jpg"
-  },
  {
      "id": "vostok-komandirskie-Black-Red-Star-01",
     "name": "Komandirskie Black Red Star",
@@ -1775,5 +1761,20 @@
     "description": "Soviet navy identity on the wrist.",
      "sold": true,
     "image": "../images/watches/navy_gold.jpg"
+  },
+     {
+     "id": "vostok-komandirskie-Black-Red-Star-02",
+    "name": "Komandirskie Black Red Star",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 85,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "When Vostok starts speaking loudly, this is what it looked like.",
+         "sold": true,
+    "image": "../images/watches/black_star1.jpg"
   }
 ]
