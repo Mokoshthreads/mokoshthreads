@@ -111,19 +111,19 @@
     "description": "Emblematic military themed watch featuring a tank with a Russian flag backdrop.",
     "image": "../images/watches/IMG_7958.jpg"
   },
-    {
+ {
    "id": "9",
-    "name": "Komandirskie Green",
+    "name": "Komandirskie Russia Patriotic Airforce",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
-    "price": 90,
+    "price": 100,
     "priceRange": "$81-120",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
-    "condition": "Working, with light scratches on acrylic",
-    "description": "Built for function with a rare striking green dial.",
-    "image": "../images/watches/IMG_3713.jpg"
+    "condition": "Great working condition.",
+    "description": "Emblematic military themed watch featuring a plane with a Russian flag backdrop.",
+    "image": "../images/watches/IMG_7960.jpg"
   },
      {
    "id": "10",
@@ -334,6 +334,20 @@
     "condition": "Excellent working condition.",
     "description": "A limited time collab with Gillette in 2004. Comes with certificate.",
     "image": "../images/watches/gilette.jpg"
+  },
+     {
+   "id": "20",
+    "name": "Komandirskie Green",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Working, with light scratches on acrylic",
+    "description": "Built for function with a rare striking green dial.",
+    "image": "../images/watches/IMG_3713.jpg"
   },
  {
      "id": "vostok-komandirskie-multibranch-white-01",
