@@ -28,7 +28,7 @@
     "image": "../images/watches/IMG_7963.jpg"
   },
   {
-     "id": "vostok-komandirskie-Tank-Gold-01",
+     "id": "3",
     "name": "Komandirskie Tank Classic",
     "brand": "Vostok",
     "era": "1990s",
@@ -40,6 +40,20 @@
     "condition": "Working, with light scratches on acrylic.",
     "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
     "image": "../images/watches/tank_classic1.jpg"
+  },
+    {
+     "id": "4",
+    "name": "Komandirskie Russian State Crest Black",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Working, with light scratches on acrylic.",
+    "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
+    "image": "../images/watches/IMG_7969.jpg"
   },
  {
      "id": "vostok-hovercraft-blue",
