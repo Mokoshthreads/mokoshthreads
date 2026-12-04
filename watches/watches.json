@@ -209,34 +209,6 @@
     "description": "Limited edition commeorative watch from the Eastern Europe Islamic Culture Association.",
     "image": "../images/watches/IMG_7972.jpg"
   },
-     {
-     "id": "16",
-    "name": "Amphibia Submarine Captain",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 160,
-    "priceRange": "$121+",
-    "movement": "Automatic Vostok 2416b",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "An artistic style of military submarine designated for the submarine's captain.",
-    "image": "../images/watches/IMG_7976.jpg"
-  },
-    {
-     "id": "17",
-    "name": "Amphibia Admiral Kuznetzov",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 160,
-    "priceRange": "$121+",
-    "movement": "Automatic Vostok 2416b",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "A tribute to Russia's aircraft-carrying missile cruiser, the Admiral Kuznetzov retired in 2017.",
-    "image": "../images/watches/IMG_7977.jpg"
-  },
    {
      "id": "18",
     "name": "Amphibia Submarine White",
@@ -435,20 +407,6 @@
     "image": "../images/watches/IMG_7955.jpg"
   },
     {
-   "id": "32",
-    "name": "Komandirskie '50 Years of Victory' cadet version",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited edition",
-    "price": 85,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In working condition.",
-    "description": "Produced in 1995, commemorating 50 years to the end of WW2. The Motherland Calls statue is emblematic to the sacrifice & history of the Soviet army.",
-    "image": "../images/watches/IMG_3609.jpg"
-  },
-    {
     "id": "33",
     "name": "Komandirskie 'Operation Desert Shield' cadet version",
     "brand": "Vostok",
@@ -475,20 +433,6 @@
     "condition": "Excellent working condition.",
      "description": "Limited edition historical watch produced in 1995 commemorating the Soviet Army's victory against Nazi Germany during WW2 or The Great Patriotic War.",
      "image": "../images/watches/50yearsgreen.jpg"
-  },
-    {
-     "id": "35",
-    "name": "Komandirskie Gillette Blue 2 Limited Edition",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited Edition",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition.",
-    "description": "A limited time collab with Gillette in 2004. Comes with certificate.",
-    "image": "../images/watches/gilette.jpg"
   },
    {
     "id": "36",
@@ -2044,5 +1988,65 @@
     "description": "A Soviet submarine watch that aged like the ocean it was meant for.",
         "sold": true,
     "image": "../images/watches/IMG_3721.jpg"
+  },
+    {
+     "id": "16",
+    "name": "Amphibia Submarine Captain",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 160,
+    "priceRange": "$121+",
+    "movement": "Automatic Vostok 2416b",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "An artistic style of military submarine designated for the submarine's captain.",
+         "sold": true,
+    "image": "../images/watches/IMG_7976.jpg"
+  },
+    {
+     "id": "35",
+    "name": "Komandirskie Gillette Blue 2 Limited Edition",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited Edition",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition.",
+    "description": "A limited time collab with Gillette in 2004. Comes with certificate.",
+        "sold": true,
+    "image": "../images/watches/gilette.jpg"
+  },
+   {
+   "id": "32",
+    "name": "Komandirskie '50 Years of Victory' cadet version",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited edition",
+    "price": 85,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In working condition.",
+    "description": "Produced in 1995, commemorating 50 years to the end of WW2. The Motherland Calls statue is emblematic to the sacrifice & history of the Soviet army.",
+       "sold": true,
+    "image": "../images/watches/IMG_3609.jpg"
+  },
+   {
+     "id": "17",
+    "name": "Amphibia Admiral Kuznetzov",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 160,
+    "priceRange": "$121+",
+    "movement": "Automatic Vostok 2416b",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "A tribute to Russia's aircraft-carrying missile cruiser, the Admiral Kuznetzov retired in 2017.",
+          "sold": true,
+    "image": "../images/watches/IMG_7977.jpg"
   }
 ]
