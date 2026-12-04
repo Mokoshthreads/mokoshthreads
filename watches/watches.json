@@ -380,12 +380,12 @@
    },
     {
     "id": "28",
-    "name": "Komandirskie Gold",
+    "name": "Komandirskie Dress Gold",
     "brand": "Vostok",
     "era": "2000s",
     "type": "Military style",
-    "price": 75,
-    "priceRange": "$31-80",
+    "price": 90,
+    "priceRange": "$81-120",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
     "condition": "Good",
@@ -408,7 +408,7 @@
   },
     {
     "id": "30",
-    "name": "Komandirskie Zakaz Mo Russia",
+    "name": "Komandirskie Aerospace Russian Forces",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Limited Edition",
@@ -534,7 +534,7 @@
    },
  {
      "id": "39",
-    "name": "Komandirskie Hovercraft Blue",
+    "name": "Komandirskie Russian Supersonic Jet Blue",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
@@ -632,7 +632,7 @@
   },
     {
      "id": "46",
-    "name": "Komandirskie Patriotic RussianAirforce",
+    "name": "Komandirskie Patriotic Russian Airforce",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
@@ -654,7 +654,7 @@
     "priceRange": "$81-120",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
-    "condition": "Excellent working condition.",
+    "condition": "Working condition, but secondhand is 4s fast per minute.",
     "description": "Shiny, sharp, blue. Unexpectedly striking in the skies.",
     "image": "../images/watches/airforce_shiny.jpg"
   },
