@@ -630,20 +630,6 @@
     "description": "Minimalist Soviet vintage with a bold red dial & gold-plated case. By Penza Watch Factory.",
     "image": "../images/watches/IMG_3601.jpg"
   } ,
-   {
-   "id": "raketa-tv-case-01",
-    "name": "TV Case White",
-    "brand": "Raketa",
-    "era": "1970s",
-    "type": "Collector classic",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Raketa 2609.HA",
-    "caseShape": "TV Case",
-    "condition": "Excellent working condition with light scratches.",
-    "description": "Gold plated casing with unique TV-case design. Dress watch with a flair & class.",
-    "image": "../images/watches/IMG_3615.jpg"
-  },
   {
    "id": "poljot-export-dress-01",
     "name": "Export Dress",
@@ -2047,5 +2033,20 @@
     "description": "A tribute to Russia's aircraft-carrying missile cruiser, the Admiral Kuznetzov retired in 2017.",
           "sold": true,
     "image": "../images/watches/IMG_7977.jpg"
+  },
+    {
+   "id": "raketa-tv-case-01",
+    "name": "TV Case White",
+    "brand": "Raketa",
+    "era": "1970s",
+    "type": "Collector classic",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Raketa 2609.HA",
+    "caseShape": "TV Case",
+    "condition": "Excellent working condition with light scratches.",
+    "description": "Gold plated casing with unique TV-case design. Dress watch with a flair & class.",
+          "sold": true,
+    "image": "../images/watches/IMG_3615.jpg"
   }
 ]
