@@ -188,7 +188,7 @@
         "Big Zero",
         "24-hour watches"
       ],
-      "featured": true,
+      "featured": false,
       "published": true,
       "readyToPublish": false,
       "series": "weekly-editorial",
@@ -213,9 +213,9 @@
         "chronographs",
         "3133"
       ],
-      "featured": false,
-      "published": false,
-      "readyToPublish": true,
+      "featured": true,
+      "published": true,
+      "readyToPublish": false,
       "series": "weekly-editorial",
       "seriesOrder": 3,
       "publishAt": "2026-12-07T12:00:00+08:00"
