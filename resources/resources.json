@@ -213,7 +213,7 @@
         "chronographs",
         "3133"
       ],
-      "featured": true,
+      "featured": false,
       "published": true,
       "readyToPublish": false,
       "series": "weekly-editorial",
@@ -238,9 +238,9 @@
         "day-date",
         "watch history"
       ],
-      "featured": false,
-      "published": false,
-      "readyToPublish": true,
+      "featured": true,
+      "published": true,
+      "readyToPublish": false,
       "series": "weekly-editorial",
       "seriesOrder": 5,
       "publishAt": "2026-12-14T12:00:00+08:00"
