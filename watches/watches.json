@@ -687,20 +687,6 @@
     "image": "../images/watches/IMG_3738.jpg"
   },
    {
-   "id": "20",
-    "name": "Komandirskie Green",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Working, with light scratches on acrylic",
-    "description": "Built for function with a rare striking green dial.",
-    "image": "../images/watches/IMG_3713.jpg"
-  },
-   {
    "id": "slava-export-dress-01",
     "name": "Export Dress",
     "brand": "Slava",
@@ -2049,5 +2035,20 @@
     "description": "Classic Soviet Raketa - minimalist export design from the final years of the USSR.",
          "sold": true,
     "image": "../images/watches/IMG_3741.jpeg"
+  },
+   {
+   "id": "20",
+    "name": "Komandirskie Green",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Working, with light scratches on acrylic",
+    "description": "Built for function with a rare striking green dial.",
+         "sold": true,
+    "image": "../images/watches/IMG_3713.jpg"
   }
 ]
