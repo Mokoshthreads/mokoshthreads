@@ -294,20 +294,6 @@
     "image": "../images/watches/IMG_7962.jpg"
   },
    {
-     "id": "25",
-    "name": "Komandirskie USSR Gold",
-    "brand": "Vostok",
-    "era": "1980s",
-    "type": "Classic style",
-    "price": 110,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "A clasic plain gold watch made in the USSR.",
-    "image": "../images/watches/IMG_7970.jpg"
-  },
-   {
      "id": "26",
     "name": "Komandirskie Tank Saint George Ribbon",
     "brand": "Vostok",
@@ -587,20 +573,6 @@
     "condition": "Working condition, but secondhand is 4s fast per minute.",
     "description": "Shiny, sharp, blue. Unexpectedly striking in the skies.",
     "image": "../images/watches/airforce_shiny.jpg"
-  },
-    {
-    "id": "48",
-    "name": "Komandirskie Zakaz Mo USSR White",
-    "brand": "Vostok",
-    "era": "1980s",
-    "type": "Limited Edition",
-    "price": 110,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Ordered by the Soviet Army and given to only soldiers.",
-    "image": "../images/watches/IMG_7961.jpg"
   },
      {
      "id": "zarya-red-gold-01",
@@ -2051,5 +2023,35 @@
     "description": "Iconic.",
         "sold": true,
     "image": "../images/watches/IMG_7974.jpg"
+  },
+    {
+     "id": "25",
+    "name": "Komandirskie USSR Gold",
+    "brand": "Vostok",
+    "era": "1980s",
+    "type": "Classic style",
+    "price": 110,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "A clasic plain gold watch made in the USSR.",
+         "sold": true,
+    "image": "../images/watches/IMG_7970.jpg"
+  },
+    {
+    "id": "48",
+    "name": "Komandirskie Zakaz Mo USSR White",
+    "brand": "Vostok",
+    "era": "1980s",
+    "type": "Limited Edition",
+    "price": 110,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Ordered by the Soviet Army and given to only soldiers.",
+         "sold": true,
+    "image": "../images/watches/IMG_7961.jpg"
   }
 ]
