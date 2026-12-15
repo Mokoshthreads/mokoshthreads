@@ -167,20 +167,6 @@
     "description": "An artistic backdrop of the blue sea with striking streaks of the rising sun.",
     "image": "../images/watches/IMG_7971.jpg"
   },
-   {
-     "id": "13",
-    "name": "Amphibia KGB USSR",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited Edition",
-    "price": 150,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2409",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Iconic.",
-    "image": "../images/watches/IMG_7974.jpg"
-  },
     {
      "id": "14",
     "name": "Amphibia 1993 70th Year Anniversary of FC Dynamo Moscow",
@@ -2050,5 +2036,20 @@
     "description": "Built for function with a rare striking green dial.",
          "sold": true,
     "image": "../images/watches/IMG_3713.jpg"
+  },
+   {
+     "id": "13",
+    "name": "Amphibia KGB USSR",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited Edition",
+    "price": 150,
+    "priceRange": "$121+",
+    "movement": "Manual Vostok 2409",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Iconic.",
+        "sold": true,
+    "image": "../images/watches/IMG_7974.jpg"
   }
 ]
