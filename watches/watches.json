@@ -1600,20 +1600,6 @@
    "sold": true,
     "image": "../images/watches/paratrooper_gold1.jpg"
   },
-   {
-   "id": "raketa-simple-dress-01",
-    "name": "Simple Dress",
-    "brand": "Raketa",
-    "era": "1980s",
-    "type": "Collector classic",
-    "price": 80,
-    "priceRange": "$31-80",
-    "movement": "Manual Raketa 2609.HA",
-    "caseShape": "Round",
-    "condition": "Working, with only light scratches on the acrylic.",
-    "description": "Classic Soviet Raketa - minimalist export design from the final years of the USSR.",
-    "image": "../images/watches/IMG_3741.jpeg"
-  },
   {
      "id": "poljot-minimalist-dress-01",
     "name": "Minimalist Dress",
@@ -2048,5 +2034,20 @@
     "description": "Gold plated casing with unique TV-case design. Dress watch with a flair & class.",
           "sold": true,
     "image": "../images/watches/IMG_3615.jpg"
+  },
+    {
+   "id": "raketa-simple-dress-01",
+    "name": "Simple Dress",
+    "brand": "Raketa",
+    "era": "1980s",
+    "type": "Collector classic",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Raketa 2609.HA",
+    "caseShape": "Round",
+    "condition": "Working, with only light scratches on the acrylic.",
+    "description": "Classic Soviet Raketa - minimalist export design from the final years of the USSR.",
+         "sold": true,
+    "image": "../images/watches/IMG_3741.jpeg"
   }
 ]
