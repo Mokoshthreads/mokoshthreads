@@ -83,20 +83,6 @@
     "description": "Forged for the naval fleet, worn through storms - this is a sailor's time that never stood still.",
     "image": "../images/watches/navy_nice1.jpg"
   },
-     {
-     "id": "7",
-    "name": "Capitan Chronoscope 4-Star",
-    "brand": "Cardi-Vostok",
-    "era": "1990s",
-    "type": "Collector classic",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition. Repurposed in a vintage Vostok case.",
-    "description": "90s Russian experimental design - when Soviet watchmaking broke the rules.",
-    "image": "../images/watches/cardivostok_4stars.jpg"
-  } ,
     {
    "id": "8",
     "name": "Komandirskie Russian Tank Green",
@@ -2053,5 +2039,20 @@
     "description": "Ordered by the Soviet Army and given to only soldiers.",
          "sold": true,
     "image": "../images/watches/IMG_7961.jpg"
-  }
+  },
+    {
+     "id": "7",
+    "name": "Capitan Chronoscope 4-Star",
+    "brand": "Cardi-Vostok",
+    "era": "1990s",
+    "type": "Collector classic",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition. Repurposed in a vintage Vostok case.",
+    "description": "90s Russian experimental design - when Soviet watchmaking broke the rules.",
+          "sold": true,
+    "image": "../images/watches/cardivostok_4stars.jpg"
+  } 
 ]
