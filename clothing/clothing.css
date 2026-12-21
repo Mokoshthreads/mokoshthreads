@@ -1397,21 +1397,46 @@
   }
 
 
+  /* Match the compact, two-column watch catalogue on phones. */
   .clothing-gallery {
-    grid-template-columns:
-      1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .clothing-card-image {
+    aspect-ratio: 1 / 1;
   }
 
 
   .clothing-card-body {
-    min-height:
-      0;
+    min-height: 0;
+    padding: 8px;
+    overflow-wrap: anywhere;
+  }
+
+  .clothing-card .clothing-tag {
+    margin-bottom: 5px;
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+  }
+
+  .clothing-card .clothing-meta {
+    font-size: 0.68rem;
+    line-height: 1.4;
+  }
+
+  .clothing-card .clothing-price {
+    margin-top: 6px;
+    padding-top: 6px;
+    font-size: 0.7rem;
+    line-height: 1.4;
   }
 
 
   .clothing-card-body h2 {
-    font-size:
-      2rem;
+    margin-bottom: 6px;
+    font-size: clamp(1.1rem, 5vw, 1.35rem);
+    line-height: 1.1;
   }
 
 
