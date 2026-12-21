@@ -1684,3 +1684,8 @@
   }
 
 }
+
+/* A full row below the enquiry actions; enabled only by verified service configuration. */
+.watches-body .watch-modal-details .modal-cta-buttons .buy-now { flex: 0 0 100%; width: 100%; }
+.watches-body .watch-modal-details .modal-cta-buttons .buy-now[hidden] { display: none; }
+.watches-body .buy-now[aria-disabled="true"] { opacity: .6; cursor: default; }

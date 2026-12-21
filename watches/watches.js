@@ -18,6 +18,28 @@ async function loadWatches() {
   const modalTelegramBtn = document.getElementById("modalTelegramBtn");
   const modalWhatsappBtn = document.getElementById("modalWhatsappBtn");
 
+  const buyNow = document.getElementById("modalBuyNowBtn");
+  const paymentConfig = window.MOKOSH_PAYMENTS || {};
+  let paymentOrigin = null;
+  let purchaseStock = new Map();
+
+  function configurePurchase(watch) {
+    if (!buyNow) return;
+    buyNow.hidden = true;
+    buyNow.removeAttribute("href");
+    buyNow.removeAttribute("aria-disabled");
+    if (!paymentOrigin || watch.sold === true || watch.collectionLink) return;
+    const stock = purchaseStock.get(watch.id);
+    if (!stock || stock.state === "sold" || stock.sgd !== watch.price * 100 || stock.myr !== watch.price * 310) return;
+    buyNow.hidden = false;
+    buyNow.textContent = stock.state === "available" ? "Buy Now" : "Temporarily reserved";
+    if (stock.state === "available") {
+      const target = new URL("/checkout", paymentOrigin);
+      target.searchParams.set("watch", watch.id);
+      buyNow.href = target.href;
+    } else buyNow.setAttribute("aria-disabled", "true");
+  }
+
   const modalDescription = document.getElementById("modalDescription");
   const modalMovement = document.getElementById("modalMovement");
   const modalCase = document.getElementById("modalCase");
@@ -60,6 +82,26 @@ async function loadWatches() {
 
     if (!Array.isArray(watches)) {
       throw new Error("watches.json must contain an array of watches.");
+    }
+
+    // The service owns availability; the public JSON remains the editorial catalogue.
+    if (paymentConfig.enabled === true) {
+      try {
+        const base = new URL(paymentConfig.apiBaseUrl);
+        if (base.protocol !== "https:" || base.username || base.password || base.pathname !== "/" || base.search || base.hash) throw new Error("Invalid payment origin");
+        const response = await fetch(new URL("/api/catalogue", base), {signal: AbortSignal.timeout(6000), cache: "no-store"});
+        if (!response.ok) throw new Error("Payments unavailable");
+        const data = await response.json();
+        if (data.checkoutEnabled === true && data.mode === paymentConfig.mode && Array.isArray(data.items)) {
+          purchaseStock = new Map(data.items.filter(w => typeof w.id === "string").map(w => [w.id, w]));
+          paymentOrigin = base.origin;
+          for (const watch of watches) {
+            if (watch.sold === true || watch.collectionLink) continue;
+            const liveStock = purchaseStock.get(watch.id);
+            if (liveStock?.state === "sold") watch.sold = true;
+          }
+        }
+      } catch { /* Enquiries remain usable when checkout cannot be reached. */ }
     }
 
     function getAvailableWatches(items) {
@@ -121,6 +163,7 @@ async function loadWatches() {
     }
 
     function openModal(watch) {
+      configurePurchase(watch);
       modalImage.src = watch.image || "";
       modalImage.alt = `${watch.brand || ""} ${watch.name || ""}`.trim();
 

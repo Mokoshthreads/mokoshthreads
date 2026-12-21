@@ -1,0 +1,11 @@
+**
+!payments/
+!payments/Dockerfile
+!payments/package.json
+!payments/package-lock.json
+!payments/src/
+!payments/src/**
+!payments/public/
+!payments/public/**
+!watches/
+!watches/watches.json
