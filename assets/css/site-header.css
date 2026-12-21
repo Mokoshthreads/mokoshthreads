@@ -1,0 +1,55 @@
+/* Shared catalogue-style header. Scoped to leave each page's content untouched. */
+body .site-header.unified-header {
+  box-sizing: border-box;
+  width: 100%; max-width: none; min-height: 78px; height: auto;
+  margin: 0; padding: 0 clamp(1.25rem, 4vw, 4rem);
+  display: flex; flex-direction: row; align-items: center;
+  justify-content: space-between; gap: 2rem;
+  position: sticky; inset: 0 auto auto; z-index: 1000;
+  background: rgba(9, 8, 6, .96); color: #eee5d8;
+  border: 0; border-bottom: 1px solid rgba(233, 223, 207, .14);
+  border-radius: 0; box-shadow: 0 10px 32px rgba(0, 0, 0, .18);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  line-height: 1.7; text-align: left;
+}
+body .site-header.unified-header .brand {
+  display: inline-flex; align-items: center; gap: .65rem;
+  margin: 0; padding: 0; color: #eee5d8; text-decoration: none;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.65rem; font-weight: 600; line-height: 1.7;
+  letter-spacing: .02em; white-space: nowrap; text-transform: none;
+}
+body .site-header.unified-header .brand-mark { color: #d1a06a; font-size: 1.25rem; }
+body .site-header.unified-header .site-nav {
+  position: static; inset: auto; width: auto; max-width: none; height: auto;
+  display: flex; flex-direction: row; flex-wrap: wrap; align-items: center;
+  justify-content: flex-start; gap: clamp(.8rem, 1.6vw, 1.6rem);
+  margin: 0; padding: 0; border: 0; background: transparent;
+  opacity: 1; visibility: visible; transform: none; box-shadow: none;
+}
+body .site-header.unified-header .site-nav a {
+  position: relative; display: inline-block; margin: 0; padding: 0;
+  border: 0; background: transparent; color: #b7ad9e; text-decoration: none;
+  font-family: "Manrope", Arial, sans-serif; font-size: .68rem;
+  font-weight: 600; line-height: 1.7; text-transform: uppercase; letter-spacing: .11em;
+  transition: color .2s ease;
+}
+body .site-header.unified-header .site-nav a:hover,
+body .site-header.unified-header .site-nav a[aria-current="page"] { color: #eee5d8; }
+body .site-header.unified-header .site-nav a::after { content: none; }
+body .site-header.unified-header .site-nav a[aria-current="page"]::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -.72rem;
+  width: auto; height: 1px; background: #d1a06a;
+}
+body .site-header.unified-header a:focus-visible { outline: 2px solid #d1a06a; outline-offset: 5px; }
+/* Legacy menu hooks remain for page scripts; navigation is always visible. */
+body .site-header.unified-header .menu-toggle,
+body .site-header.unified-header .menu-button,
+body .site-header.unified-header .mobile-nav { display: none; }
+@media (max-width: 1050px) {
+  body .site-header.unified-header {
+    flex-direction: column; align-items: flex-start; padding: 18px 22px; gap: 12px;
+  }
+  body .site-header.unified-header .site-nav { gap: .7rem 1rem; }
+  body .site-header.unified-header .site-nav a { font-size: .59rem; }
+}
