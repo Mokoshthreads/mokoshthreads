@@ -440,3 +440,14 @@ test("test/live webhook mismatch cannot confirm payment", async () => {
   assert.equal(r.status, 400);
   assert.equal((await store.item("test-watch")).state, "reserved");
 });
+
+test("checkout preserves the form origin and allows the Stripe redirect", async () => {
+  await reset();
+  const response = await fetch(url + "/checkout?watch=test-watch");
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get("referrer-policy"), "same-origin");
+  assert.ok(
+    response.headers.get("content-security-policy").split(";")
+      .includes("form-action 'self' https://checkout.stripe.com"),
+  );
+});

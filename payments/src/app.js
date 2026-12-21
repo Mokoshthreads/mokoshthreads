@@ -17,13 +17,14 @@ export function app({
   app.set("trust proxy", 1);
   app.use(
     helmet({
+      referrerPolicy: { policy: "same-origin" },
       contentSecurityPolicy: {
         directives: {
           defaultSrc: ["'self'"],
           scriptSrc: ["'self'"],
           styleSrc: ["'self'"],
           imgSrc: ["'self'", "https://mokoshthreads.com"],
-          formAction: ["'self'"],
+          formAction: ["'self'", "https://checkout.stripe.com"],
           connectSrc: ["'self'"],
           frameAncestors: ["'none'"],
         },
