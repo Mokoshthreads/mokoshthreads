@@ -1,712 +1,529 @@
 [
-   {
-     "id": "1",
-    "name": "Komandirskie Commandos Black Gold",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Sleek Russian state crest eagle intertwined with the Commando word. A true Commando's watch.",
-    "image": "../images/watches/IMG_7954.jpg"
-  },
-   {
-     "id": "2",
-    "name": "Komandirskie Long-range Aviation Radar",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Long-range aviation of the Russian military themed dial. A pride of the military.",
-    "image": "../images/watches/IMG_7963.jpg"
-  },
   {
-     "id": "3",
-    "name": "Komandirskie Tank Classic",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
-    "image": "../images/watches/tank_classic1.jpg"
-  },
-    {
-     "id": "4",
-    "name": "Komandirskie Russian State Crest Black",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
-    "image": "../images/watches/IMG_7969.jpg"
-  },
-    {
-     "id": "5",
-    "name": "Komandirskie Black Red Star",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "When Vostok starts speaking loudly, this is what it looked like.",
-    "image": "../images/watches/black_star.jpg"
-  },
-   {
-   "id": "6",
-    "name": "Komandirskie Naval Army",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Forged for the naval fleet, worn through storms - this is a sailor's time that never stood still.",
-    "image": "../images/watches/navy_nice1.jpg"
-  },
-    {
-   "id": "8",
-    "name": "Komandirskie Russian Tank Green",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Emblematic military themed watch featuring a tank with a Russian flag backdrop.",
-    "image": "../images/watches/IMG_7958.jpg"
-  },
- {
-   "id": "9",
-    "name": "Komandirskie Russia Patriotic Airforce",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Emblematic military themed watch featuring a plane with a Russian flag backdrop.",
-    "image": "../images/watches/IMG_7960.jpg"
-  },
-     {
-   "id": "10",
-    "name": "Komandirskie Naval Army",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Forged for the naval fleet, worn through storms - this is a sailor's time that never stood still.",
-    "image": "../images/watches/navy_nice.jpg"
-  },
-    {
-     "id": "11",
-    "name": "Amphibia Russia White",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Classic style",
-    "price": 130,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2409",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Simple Patriotic Russian estate crest and flag.",
-    "image": "../images/watches/russia_white.jpg"
-  },
-     {
-     "id": "12",
+    "id": "12",
     "name": "Amphibia Blue Majestic Sea",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
-    "price": 160,
+    "price": 150,
     "priceRange": "$121+",
     "movement": "Automatic Vostok 2416b",
     "caseShape": "Round",
     "condition": "Great working condition.",
     "description": "An artistic backdrop of the blue sea with striking streaks of the rising sun.",
     "image": "../images/watches/IMG_7971.jpg"
-  },
-    {
-     "id": "14",
-    "name": "Amphibia 1993 70th Year Anniversary of FC Dynamo Moscow",
-    "brand": "Vostok",
-    "era": "1993",
-    "type": "Limited Edition",
-    "price": 140,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2409",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Limited edition release in 1993 to commemorate one of Russia's most successful football club.",
-    "image": "../images/watches/IMG_7973.jpg"
-  },
-    {
-     "id": "15",
-    "name": "Amphibia Eastern Europe Islamic Culture Association",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited Edition",
-    "price": 150,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2409",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Limited edition commeorative watch from the Eastern Europe Islamic Culture Association.",
-    "image": "../images/watches/IMG_7972.jpg"
-  },
-   {
-     "id": "18",
-    "name": "Amphibia Submarine White",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 130,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2409",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "White clean dial with Russia's military submarine.",
-    "image": "../images/watches/IMG_7975.jpg"
-  },
-    {
-   "id": "19",
-    "name": "Amphibia Albatross",
-    "brand": "Vostok",
-    "era": "1980s",
-    "type": "Collector classic",
-    "price": 120,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2409",
-    "caseShape": "Cushion",
-    "condition": "In working condition.",
-    "description": "Named after Project 1124 'Albatross' small anti-submarine ships built in the 1970s.",
-    "image": "../images/watches/amphibia_albatross.jpg"
-  } ,
-    {
-     "id": "20",
-    "name": "Komandirskie Russian Airplanes Gold",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "A unique patriotic showmanship of Russia's fighter planes spewing the Russian flag colours.",
-    "image": "../images/watches/IMG_7959.jpg"
-  },
-    {
-     "id": "21",
+},
+  {
+    "id": "21",
     "name": "Admiralskie Gold Epaulettes",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
-    "price": 100,
+    "price": 90,
     "priceRange": "$81-120",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
     "condition": "In good working condition. New acrylic glass.",
     "description": "An admiral's watch with crown at 3 o'clock.",
     "image": "../images/watches/IMG_7957.jpg"
-  },
-   {
-     "id": "22",
-    "name": "Komandirskie Signal Corps Gold",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Brilliant gold dial with Russia's Signal Corp emblem.",
-    "image": "../images/watches/IMG_7965.jpg"
-  },
-    {
-     "id": "23",
-    "name": "Komandirskie Artillery Unit Gold",
+},
+  {
+    "id": "18",
+    "name": "Amphibia Submarine White",
     "brand": "Vostok",
     "era": "1990s",
     "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "Brilliant gold dial with Russia's range of artillary weapons and vehicles.",
-    "image": "../images/watches/IMG_7966.jpg"
-  },
-    {
-     "id": "24",
-    "name": "Komandirskie Commandos St. George Ribbon",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "A commando's watch, in gold with Russia's state crest.",
-    "image": "../images/watches/IMG_7962.jpg"
-  },
-   {
-     "id": "26",
-    "name": "Komandirskie Tank Saint George Ribbon",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "A tank dial with the Russian state crest and Order of the Saint George ribbon for military valor.",
-    "image": "../images/watches/IMG_7956.jpg"
-  },
-   {
-    "id": "27",
-    "name": "Komandirskie Commandos",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Collector classic",
-    "type": "Military style",
-    "price": 75,
-    "priceRange": "$31–80",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Good - with scratches on acrylic, & natural aging on bezel",
-    "description": "An export market focused Vostok watch to meet Western aesthetics.",
-    "image": "../images/watches/IMG_3821.jpeg"
-   },
-    {
-    "id": "28",
-    "name": "Komandirskie Dress Gold",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Good",
-    "description": "Simple and elegant. Showcases the simplicity and endurance of Russian-made product.",
-    "image": "../images/watches/plain_gold.jpg"
-  },
-    {
-    "id": "29",
-    "name": "Komandirskie Paratrooper Gold",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Collector classic",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Soviet airborne identity on the wrist.",
-    "image": "../images/watches/paratrooper_gold.jpg"
-  },
-    {
-    "id": "30",
-    "name": "Komandirskie Aerospace Russian Forces",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited Edition",
-    "price": 110,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "Ordered by the newly incorporated Russian Army and given to only soldiers.",
-    "image": "../images/watches/IMG_7968.jpg"
-  },
-    {
-    "id": "31",
-    "name": "Komandirskie 300 Year Anniversary of the Russian Navy",
-    "brand": "Vostok",
-    "era": "1996",
-    "type": "Limited Edition",
-    "price": 130,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Great working condition.",
-    "description": "1996 commemorative model to celebrate 300 years of the Russian Navy.",
-    "image": "../images/watches/IMG_7955.jpg"
-  },
-    {
-    "id": "33",
-    "name": "Komandirskie 'Operation Desert Shield' cadet version",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Collector classic",
-    "price": 90,
-    "priceRange": "$31-80",
-    "movement": "Manual Vostok 2409A",
-    "caseShape": "Round",
-    "condition": "Good",
-    "description": "Historical time-piece. Made in 1990-1991 to commemorate Operation Desert Shield, symbolizing Russia's support and allegiance to the USA. Mini 34mm cadet version.",
-    "image": "../images/watches/IMG_3246.jpeg"
-  },
-   {
-     "id": "34",
-    "name": "Komandirskie '50 Years Victory' Green Commemorative Watch",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited edition",
-    "price": 130,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition.",
-     "description": "Limited edition historical watch produced in 1995 commemorating the Soviet Army's victory against Nazi Germany during WW2 or The Great Patriotic War.",
-     "image": "../images/watches/50yearsgreen.jpg"
-  },
-   {
-    "id": "36",
-    "name": "Komandirskie Honoured Doctor Award Chuvash Republic Watch",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited edition",
     "price": 120,
     "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition.",
-    "description": "Ordered by the Chuvash Republic and awarded to doctors for their honourable service.",
-    "image": "../images/watches/special.jpg"
-   },
-   {
-     "id": "37",
-    "name": "Komandirskie '300 Years of the Russian Navy' Commemorative Watch",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited edition",
-    "price": 130,
-    "priceRange": "$121+",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition - Recently serviced.",
-     "description": "Limited edition historical watch produced in 1996 commemorating 300 years since the founding of the Russian Navy in 1696.",
-     "image": "../images/watches/IMG_3813.jpeg"
-  },
-    {
-    "id": "38",
-    "name": "Komandirskie Azerbaijan Airlines Commemorative Watch",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Limited edition",
-    "price": 95,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Hexagon",
-    "condition": "Good working condition.",
-    "description": "A rare Azerbaijan Airlines (AZAL) commissioned commemorative watch - a unique crossover of Soviet watchmaking and modern aviation identity.",
-    "image": "../images/watches/IMG_3823.jpeg"
-   },
- {
-     "id": "39",
-    "name": "Komandirskie Russian Supersonic Jet Blue",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "In good working condition. New acrylic glass.",
-    "description": "A unique patriotic showmanship of Russia's latest military arsenal in the midst of changes during the dissolution of the Soviet Union.",
-    "image": "../images/watches/hovercraft_blue.jpg"
-  },
-  {
-     "id": "40",
-    "name": "Komandirskie Navy Light Blue",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition - Recently serviced.",
-    "description": "Soviet Naval Command Watch - Built for the Sea.",
-    "image": "../images/watches/IMG_3797.jpeg"
-  },
-  {
-    "id": "41",
-    "name": "Admiralskie Blue",
-    "brand": "Vostok",
-    "era": "2000s",
-    "type": "Military style",
-    "price": 90,
-    "priceRange": "$81–120",
-    "image": "../images/watches/IMG_3819.jpeg",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Working with slight general wear.",
-    "description": "A bold military-themed Soviet watch with strong wrist presence. A true Admiral's watch."
-  },
-        {
-     "id": "42",
-    "name": "Pogranichniye Border Guards",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 110,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
+    "movement": "Manual Vostok 2409",
     "caseShape": "Round",
     "condition": "Great working condition.",
-    "description": "An interesting upgrade to the Komandirskie watch with the Russian Vorder Guards emblem on it.",
-    "image": "../images/watches/borderguards.jpg"
-  },
- {
-     "id": "43",
-    "name": "Komandirskie Russian Warship",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 110,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition - Recently serviced.",
-    "description": "Soviet Naval Patriotic Watch - A New Identity after the fall of the Soviet Union.",
-     "image": "../images/watches/IMG_3809.jpeg"
-  },
+    "description": "White clean dial with Russia's military submarine.",
+    "image": "../images/watches/IMG_7975.jpg"
+},
   {
-     "id": "44",
-    "name": "Komandirskie White Gold Star",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 110,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition - Recently serviced.",
-    "description": "Soviet  with Russian emblem. Stunning mesmerizing design.",
-    "image": "../images/watches/tank_goldstar.jpg"
-  },
-  {
-     "id": "45",
-    "name": "Russian Imperator",
-    "brand": "Poljot",
-    "era": "1990s",
-    "type": "Collector classic",
-    "price": 85,
-    "priceRange": "$81-120",
-    "movement": "Manual Poljot 2612.1",
-    "caseShape": "Round",
-    "condition": "Working - worn, with scratches on acrylic and bracelet",
-    "description": "Gold-plated with in-built alarm mechanism. Made in 1993 to commemorate the 125th anniversary of the birth of the last Russian Tsar.",
-    "image": "../images/watches/IMG_3232.jpg"
-  },
-    {
-     "id": "46",
-    "name": "Komandirskie Patriotic Russian Airforce",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition - Recently serviced.",
-    "description": "Russian fighter planes with Russian flag. Stunning mesmerizing design.",
-    "image": "../images/watches/IMG_7964.jpg"
-  },
-    {
-     "id": "47",
-    "name": "Komandirskie Airforce Shiny Blue",
-    "brand": "Vostok",
-    "era": "1990s",
-    "type": "Military style",
-    "price": 100,
-    "priceRange": "$81-120",
-    "movement": "Manual Vostok 2414A",
-    "caseShape": "Round",
-    "condition": "Working condition, but secondhand is 4s fast per minute.",
-    "description": "Shiny, sharp, blue. Unexpectedly striking in the skies.",
-    "image": "../images/watches/airforce_shiny.jpg"
-  },
-     {
-     "id": "zarya-red-gold-01",
+    "id": "zarya-red-gold-01",
     "name": "Red Gold",
     "brand": "Zarya",
     "era": "1980s",
     "type": "Vintage classic",
-    "price": 45,
+    "price": 35,
     "priceRange": "$31-80",
     "movement": "Manual",
     "caseShape": "Rounded Hexagon",
     "condition": "Working - slight crack in acrylic. Patina on red dial.",
     "description": "Minimalist Soviet vintage with a bold red dial & gold-plated case. By Penza Watch Factory.",
     "image": "../images/watches/IMG_3601.jpg"
-  } ,
+},
   {
-   "id": "poljot-export-dress-01",
-    "name": "Export Dress",
-    "brand": "Poljot",
-    "era": "1970s",
-    "type": "Collector classic",
-    "price": 120,
-    "priceRange": "$81-120",
-    "movement": "Manual Poljot 2414/2414A",
-    "caseShape": "Round",
-    "condition": "Excellent working condition with a small crack in the acrylic.",
-    "description": "A quiet relic of Soviet engineering - where simplicity, steel, and time itself were built to endure.",
-    "image": "../images/watches/IMG_3680.jpg"
-  },
-    {
-   "id": "pobeda-export-classic-01",
-    "name": "Export Classic",
-    "brand": "Pobeda",
-    "era": "1960s",
-    "type": "Collector classic",
+    "id": "8",
+    "name": "Komandirskie Russian Tank Green",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
     "price": 90,
     "priceRange": "$81-120",
-    "movement": "Manual Pobeda K-26",
+    "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
-    "condition": "Working, with patina on dial and light scratches on acrylic.",
-    "description": "Built in the shadows of the Cold War, this Pobeda ticks with quiet Soviet resilience-simple, worn, enduring.",
-    "image": "../images/watches/IMG_3691.jpg"
-  },
-      {
-   "id": "raketa-date-black-01",
+    "condition": "Great working condition.",
+    "description": "Emblematic military themed watch featuring a tank with a Russian flag backdrop.",
+    "image": "../images/watches/IMG_7958.jpg"
+},
+  {
+    "id": "raketa-date-black-01",
     "name": "Date Black",
     "brand": "Raketa",
     "era": "1970s",
     "type": "Collector classic",
-    "price": 100,
+    "price": 90,
     "priceRange": "$81-120",
     "movement": "Manual Raketa 2628.H",
     "caseShape": "Round",
     "condition": "Working, with light scratches on the acrylic.",
     "description": "A mechnaical Soviet classic - simple, honest, enduring. With Cyrillic date function",
     "image": "../images/watches/IMG_3719.jpg"
-  },
-       {
-   "id": "zim-franken-01",
-    "name": "Franken Dress Watch - Raketa movement",
-    "brand": "ZiM",
-    "era": "1970s",
-    "type": "Vintage classic",
-    "price": 50,
-    "priceRange": "$31-80",
-    "movement": "Manual Raketa 2609.HA",
+},
+  {
+    "id": "39",
+    "name": "Komandirskie Russian Supersonic Jet Blue",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
-    "condition": "Excellent Working, with light scratches on the acrylic.",
-    "description": "A Soviet franken watch with center seconds Raketa movement housed within a ZiM dial.",
-    "image": "../images/watches/IMG_3738.jpg"
-  },
-   {
-   "id": "slava-export-dress-01",
-    "name": "Export Dress",
-    "brand": "Slava",
-    "era": "1970s",
-    "type": "Vintage classic",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "A unique patriotic showmanship of Russia's latest military arsenal in the midst of changes during the dissolution of the Soviet Union.",
+    "image": "../images/watches/hovercraft_blue.jpg"
+},
+  {
+    "id": "22",
+    "name": "Komandirskie Signal Corps Gold",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
     "price": 80,
     "priceRange": "$31-80",
-    "movement": "Manual Slava 2414/2427",
+    "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
-    "condition": "Working, with scratched crystal and oxidation on dial.",
-    "description": "Slava - one of the few Soviet watches with a dual mainspring movement.",
-    "image": "../images/watches/IMG_3743.jpeg"
-  },
-    {
-     "id": "slava-ladies-ornamental-01",
-    "name": "Ladies Ornamental",
-    "brand": "Slava",
-    "era": "1970s",
-    "type": "Vintage classic",
-    "price": 35,
-    "priceRange": "$31-80",
-    "movement": "Manual",
-    "caseShape": "Small Rounded",
-    "condition": "Working, heavy plating wear across bracelet.",
-    "description": "An exceptionally unique design - a statement piece, more ornament than instrument.",
-    "image": "../images/watches/IMG_3765.jpeg"
-  },
-      {
-     "id": "chaika-Black-Red-01",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Brilliant gold dial with Russia's Signal Corp emblem.",
+    "image": "../images/watches/IMG_7965.jpg"
+},
+  {
+    "id": "44",
+    "name": "Komandirskie White Gold Star",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition - Recently serviced.",
+    "description": "Soviet  with Russian emblem. Stunning mesmerizing design.",
+    "image": "../images/watches/tank_goldstar.jpg"
+},
+  {
+    "id": "chaika-Black-Red-01",
     "name": "Black Red",
     "brand": "Chaika",
     "era": "1970s",
     "type": "Vintage classic",
-    "price": 65,
+    "price": 55,
     "priceRange": "$31-80",
     "movement": "Manual Chaika 1601/1600",
     "caseShape": "Cushion TV",
     "condition": "Working, with slight cracks on the crystal and signs of patina on casing.",
     "description": "A relic of late-Soviet design, where black steel met red signals.",
     "image": "../images/watches/IMG_3772.jpeg"
-  },
+},
   {
-   "id": "vostok-komandirskie-tropical-brown-zakaz-01",
+    "id": "34",
+    "name": "Komandirskie '50 Years Victory' Green Commemorative Watch",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited edition",
+    "price": 120,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition.",
+    "description": "Limited edition historical watch produced in 1995 commemorating the Soviet Army's victory against Nazi Germany during WW2 or The Great Patriotic War.",
+    "image": "../images/watches/50yearsgreen.jpg"
+},
+  {
+    "id": "1",
+    "name": "Komandirskie Commandos Black Gold",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Sleek Russian state crest eagle intertwined with the Commando word. A true Commando's watch.",
+    "image": "../images/watches/IMG_7954.jpg"
+},
+  {
+    "id": "slava-ladies-ornamental-01",
+    "name": "Ladies Ornamental",
+    "brand": "Slava",
+    "era": "1970s",
+    "type": "Vintage classic",
+    "price": 25,
+    "priceRange": "$0-30",
+    "movement": "Manual",
+    "caseShape": "Small Rounded",
+    "condition": "Working, heavy plating wear across bracelet.",
+    "description": "An exceptionally unique design - a statement piece, more ornament than instrument.",
+    "image": "../images/watches/IMG_3765.jpeg"
+},
+  {
+    "id": "4",
+    "name": "Komandirskie Russian State Crest Black",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
+    "image": "../images/watches/IMG_7969.jpg"
+},
+  {
+    "id": "vostok-komandirskie-tropical-brown-zakaz-01",
     "name": "Komandirskie Zakaz Mo USSR Tropical Brown",
     "brand": "Vostok",
     "era": "1980s",
     "type": "Collector classic",
-    "price": 80,
+    "price": 70,
     "priceRange": "$31-80",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Cushion",
     "condition": "Working, well-used with gold-plating wear & scratches on acrylic",
     "description": "By order of the Soviet Military. A true historical vintage piece.",
     "image": "../images/watches/IMG_3785.jpeg"
-  } ,
-   {
-     "id": "vostok-komandirskie-Dolphinmarine-01",
+},
+  {
+    "id": "29",
+    "name": "Komandirskie Paratrooper Gold",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Collector classic",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Soviet airborne identity on the wrist.",
+    "image": "../images/watches/paratrooper_gold.jpg"
+},
+  {
+    "id": "31",
+    "name": "Komandirskie 300 Year Anniversary of the Russian Navy",
+    "brand": "Vostok",
+    "era": "1996",
+    "type": "Limited Edition",
+    "price": 120,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "1996 commemorative model to celebrate 300 years of the Russian Navy.",
+    "image": "../images/watches/IMG_7955.jpg"
+},
+  {
+    "id": "slava-export-dress-01",
+    "name": "Export Dress",
+    "brand": "Slava",
+    "era": "1970s",
+    "type": "Vintage classic",
+    "price": 70,
+    "priceRange": "$31-80",
+    "movement": "Manual Slava 2414/2427",
+    "caseShape": "Round",
+    "condition": "Working, with scratched crystal and oxidation on dial.",
+    "description": "Slava - one of the few Soviet watches with a dual mainspring movement.",
+    "image": "../images/watches/IMG_3743.jpeg"
+},
+  {
+    "id": "41",
+    "name": "Admiralskie Blue",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 80,
+    "priceRange": "$31-80",
+    "image": "../images/watches/IMG_3819.jpeg",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Working with slight general wear.",
+    "description": "A bold military-themed Soviet watch with strong wrist presence. A true Admiral's watch."
+},
+  {
+    "id": "28",
+    "name": "Komandirskie Dress Gold",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Good",
+    "description": "Simple and elegant. Showcases the simplicity and endurance of Russian-made product.",
+    "image": "../images/watches/plain_gold.jpg"
+},
+  {
+    "id": "5",
+    "name": "Komandirskie Black Red Star",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "When Vostok starts speaking loudly, this is what it looked like.",
+    "image": "../images/watches/black_star.jpg"
+},
+  {
+    "id": "9",
+    "name": "Komandirskie Russia Patriotic Airforce",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Emblematic military themed watch featuring a plane with a Russian flag backdrop.",
+    "image": "../images/watches/IMG_7960.jpg"
+},
+  {
+    "id": "poljot-export-dress-01",
+    "name": "Export Dress",
+    "brand": "Poljot",
+    "era": "1970s",
+    "type": "Collector classic",
+    "price": 110,
+    "priceRange": "$81-120",
+    "movement": "Manual Poljot 2414/2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition with a small crack in the acrylic.",
+    "description": "A quiet relic of Soviet engineering - where simplicity, steel, and time itself were built to endure.",
+    "image": "../images/watches/IMG_3680.jpg"
+},
+  {
+    "id": "20",
+    "name": "Komandirskie Russian Airplanes Gold",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "A unique patriotic showmanship of Russia's fighter planes spewing the Russian flag colours.",
+    "image": "../images/watches/IMG_7959.jpg"
+},
+  {
+    "id": "47",
+    "name": "Komandirskie Airforce Shiny Blue",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Working condition, but secondhand is 4s fast per minute.",
+    "description": "Shiny, sharp, blue. Unexpectedly striking in the skies.",
+    "image": "../images/watches/airforce_shiny.jpg"
+},
+  {
+    "id": "11",
+    "name": "Amphibia Russia White",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Classic style",
+    "price": 120,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2409",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Simple Patriotic Russian estate crest and flag.",
+    "image": "../images/watches/russia_white.jpg"
+},
+  {
+    "id": "vostok-komandirskie-Dolphinmarine-01",
     "name": "Komandirskie Dolphin Marine Tropical",
     "brand": "Vostok",
     "era": "1980s",
     "type": "Collector Classic",
-    "price": 100,
+    "price": 90,
     "priceRange": "$81-120",
     "movement": "Manual Vostok 2414A",
     "caseShape": "Round",
     "condition": "Working condition - light scratches on acrylic & brassing of case.",
     "description": "A lesser-seen dolphin dial Komandirskie - made in the USSR for civilian market, now aged into a rich tropical brown.",
     "image": "../images/watches/IMG_3841.jpeg"
-  },  
+},
+  {
+    "id": "45",
+    "name": "Russian Imperator",
+    "brand": "Poljot",
+    "era": "1990s",
+    "type": "Collector classic",
+    "price": 75,
+    "priceRange": "$31-80",
+    "movement": "Manual Poljot 2612.1",
+    "caseShape": "Round",
+    "condition": "Working - worn, with scratches on acrylic and bracelet",
+    "description": "Gold-plated with in-built alarm mechanism. Made in 1993 to commemorate the 125th anniversary of the birth of the last Russian Tsar.",
+    "image": "../images/watches/IMG_3232.jpg"
+},
+  {
+    "id": "40",
+    "name": "Komandirskie Navy Light Blue",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition - Recently serviced.",
+    "description": "Soviet Naval Command Watch - Built for the Sea.",
+    "image": "../images/watches/IMG_3797.jpeg"
+},
+  {
+    "id": "36",
+    "name": "Komandirskie Honoured Doctor Award Chuvash Republic Watch",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited edition",
+    "price": 110,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition.",
+    "description": "Ordered by the Chuvash Republic and awarded to doctors for their honourable service.",
+    "image": "../images/watches/special.jpg"
+},
+  {
+    "id": "23",
+    "name": "Komandirskie Artillery Unit Gold",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Brilliant gold dial with Russia's range of artillary weapons and vehicles.",
+    "image": "../images/watches/IMG_7966.jpg"
+},
+  {
+    "id": "27",
+    "name": "Komandirskie Commandos",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 65,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Good - with scratches on acrylic, & natural aging on bezel",
+    "description": "An export market focused Vostok watch to meet Western aesthetics.",
+    "image": "../images/watches/IMG_3821.jpeg"
+},
+  {
+    "id": "zim-franken-01",
+    "name": "Franken Dress Watch - Raketa movement",
+    "brand": "ZiM",
+    "era": "1970s",
+    "type": "Vintage classic",
+    "price": 40,
+    "priceRange": "$31-80",
+    "movement": "Manual Raketa 2609.HA",
+    "caseShape": "Round",
+    "condition": "Excellent Working, with light scratches on the acrylic.",
+    "description": "A Soviet franken watch with center seconds Raketa movement housed within a ZiM dial.",
+    "image": "../images/watches/IMG_3738.jpg"
+},
+  {
+    "id": "46",
+    "name": "Komandirskie Patriotic Russian Airforce",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition - Recently serviced.",
+    "description": "Russian fighter planes with Russian flag. Stunning mesmerizing design.",
+    "image": "../images/watches/IMG_7964.jpg"
+},
+  {
+    "id": "14",
+    "name": "Amphibia 1993 70th Year Anniversary of FC Dynamo Moscow",
+    "brand": "Vostok",
+    "era": "1993",
+    "type": "Limited Edition",
+    "price": 130,
+    "priceRange": "$121+",
+    "movement": "Manual Vostok 2409",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Limited edition release in 1993 to commemorate one of Russia's most successful football club.",
+    "image": "../images/watches/IMG_7973.jpg"
+},
+  {
+    "id": "24",
+    "name": "Komandirskie Commandos St. George Ribbon",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "A commando's watch, in gold with Russia's state crest.",
+    "image": "../images/watches/IMG_7962.jpg"
+},
+  {
+    "id": "26",
+    "name": "Komandirskie Tank Saint George Ribbon",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "A tank dial with the Russian state crest and Order of the Saint George ribbon for military valor.",
+    "image": "../images/watches/IMG_7956.jpg"
+},
   {
     "id": "collectible-dials",
     "name": "Collectible Dials",
     "brand": "Collectible Dials",
     "era": "1980s-1990s",
     "type": "Parts/ Collector",
-    "price": 20,
+    "price": 10,
     "priceRange": "$0-30",
     "movement": "Various",
     "caseShape": "Various",
@@ -715,7 +532,189 @@
     "image": "../images/watches/IMG_4042.jpeg",
     "collectionLink": "../dials/",
     "collectionButtonText": "Browse Dial Collection"
-  },
+},
+  {
+    "id": "19",
+    "name": "Amphibia Albatross",
+    "brand": "Vostok",
+    "era": "1980s",
+    "type": "Collector classic",
+    "price": 110,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2409",
+    "caseShape": "Cushion",
+    "condition": "In working condition.",
+    "description": "Named after Project 1124 'Albatross' small anti-submarine ships built in the 1970s.",
+    "image": "../images/watches/amphibia_albatross.jpg"
+},
+  {
+    "id": "43",
+    "name": "Komandirskie Russian Warship",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition - Recently serviced.",
+    "description": "Soviet Naval Patriotic Watch - A New Identity after the fall of the Soviet Union.",
+    "image": "../images/watches/IMG_3809.jpeg"
+},
+  {
+    "id": "38",
+    "name": "Komandirskie Azerbaijan Airlines Commemorative Watch",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited edition",
+    "price": 85,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Hexagon",
+    "condition": "Good working condition.",
+    "description": "A rare Azerbaijan Airlines (AZAL) commissioned commemorative watch - a unique crossover of Soviet watchmaking and modern aviation identity.",
+    "image": "../images/watches/IMG_3823.jpeg"
+},
+  {
+    "id": "6",
+    "name": "Komandirskie Naval Army",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Forged for the naval fleet, worn through storms - this is a sailor's time that never stood still.",
+    "image": "../images/watches/navy_nice1.jpg"
+},
+  {
+    "id": "pobeda-export-classic-01",
+    "name": "Export Classic",
+    "brand": "Pobeda",
+    "era": "1960s",
+    "type": "Collector classic",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Pobeda K-26",
+    "caseShape": "Round",
+    "condition": "Working, with patina on dial and light scratches on acrylic.",
+    "description": "Built in the shadows of the Cold War, this Pobeda ticks with quiet Soviet resilience-simple, worn, enduring.",
+    "image": "../images/watches/IMG_3691.jpg"
+},
+  {
+    "id": "10",
+    "name": "Komandirskie Naval Army",
+    "brand": "Vostok",
+    "era": "2000s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Forged for the naval fleet, worn through storms - this is a sailor's time that never stood still.",
+    "image": "../images/watches/navy_nice.jpg"
+},
+  {
+    "id": "2",
+    "name": "Komandirskie Long-range Aviation Radar",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Long-range aviation of the Russian military themed dial. A pride of the military.",
+    "image": "../images/watches/IMG_7963.jpg"
+},
+  {
+    "id": "42",
+    "name": "Pogranichniye Border Guards",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "An interesting upgrade to the Komandirskie watch with the Russian Vorder Guards emblem on it.",
+    "image": "../images/watches/borderguards.jpg"
+},
+  {
+    "id": "15",
+    "name": "Amphibia Eastern Europe Islamic Culture Association",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited Edition",
+    "price": 140,
+    "priceRange": "$121+",
+    "movement": "Manual Vostok 2409",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Limited edition commeorative watch from the Eastern Europe Islamic Culture Association.",
+    "image": "../images/watches/IMG_7972.jpg"
+},
+  {
+    "id": "33",
+    "name": "Komandirskie 'Operation Desert Shield' cadet version",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Collector classic",
+    "price": 80,
+    "priceRange": "$31-80",
+    "movement": "Manual Vostok 2409A",
+    "caseShape": "Round",
+    "condition": "Good",
+    "description": "Historical time-piece. Made in 1990-1991 to commemorate Operation Desert Shield, symbolizing Russia's support and allegiance to the USA. Mini 34mm cadet version.",
+    "image": "../images/watches/IMG_3246.jpeg"
+},
+  {
+    "id": "37",
+    "name": "Komandirskie '300 Years of the Russian Navy' Commemorative Watch",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited edition",
+    "price": 120,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Excellent working condition - Recently serviced.",
+    "description": "Limited edition historical watch produced in 1996 commemorating 300 years since the founding of the Russian Navy in 1696.",
+    "image": "../images/watches/IMG_3813.jpeg"
+},
+  {
+    "id": "3",
+    "name": "Komandirskie Tank Classic",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Military style",
+    "price": 90,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "In good working condition. New acrylic glass.",
+    "description": "Great entry piece for collecting Vostok timepieces. Military-theme, simple, long-lasting.",
+    "image": "../images/watches/tank_classic1.jpg"
+},
+  {
+    "id": "30",
+    "name": "Komandirskie Aerospace Russian Forces",
+    "brand": "Vostok",
+    "era": "1990s",
+    "type": "Limited Edition",
+    "price": 100,
+    "priceRange": "$81-120",
+    "movement": "Manual Vostok 2414A",
+    "caseShape": "Round",
+    "condition": "Great working condition.",
+    "description": "Ordered by the newly incorporated Russian Army and given to only soldiers.",
+    "image": "../images/watches/IMG_7968.jpg"
+},
   {
      "id": "zarya-rectangle-dress-01",
     "name": "Rectangle Dress",
@@ -746,7 +745,7 @@
   "sold": true,
     "image": "../images/watches/amphibia_airforce.jpg"
   },
- {
+  {
    "id": "sold",
     "name": "Komandirskie '75 Years of Border Patrol'",
     "brand": "Vostok",
@@ -761,7 +760,7 @@
   "sold": true,
     "image": "../images/watches/sold1.jpg"
   },
- {
+  {
    "id": "sold1",
     "name": "Komandirskie 'Aviation Club' Limited Edition",
     "brand": "Vostok",
@@ -776,7 +775,7 @@
   "sold": true,
     "image": "../images/watches/sold2.jpg"
   },
- {
+  {
    "id": "sold2",
     "name": "Komandirskie USSR Victory",
     "brand": "Vostok",
@@ -791,7 +790,7 @@
   "sold": true,
     "image": "../images/watches/sold3.jpg"
   },
- {
+  {
    "id": "sold3",
     "name": "Komandirskie 50 Years of Victory",
     "brand": "Vostok",
@@ -806,7 +805,7 @@
   "sold": true,
     "image": "../images/watches/sold4.jpg"
  },
-      {
+  {
    "id": "vostok-dress-01",
     "name": "Dress",
     "brand": "Vostok",
@@ -821,7 +820,7 @@
         "sold": true,
     "image": "../images/watches/IMG_4040.jpeg"
   },
-    {
+  {
    "id": "vostok-komandirskie-blue-zakaz-01",
     "name": "Komandirskie Zakaz Mo USSR Blue",
     "brand": "Vostok",
@@ -851,7 +850,7 @@
      "sold": true,
     "image": "../images/watches/IMG_3803.jpeg"
   },
-   {
+  {
      "id": "vostok-komandirskie-legionnaire-01",
     "name": "Komandirskie Legionnaire",
     "brand": "Vostok",
@@ -866,7 +865,7 @@
       "sold": true,
     "image": "../images/watches/IMG_3833.jpeg"
   },
-   {
+  {
      "id": "vostok-komandirskie-Russian-Warship-02",
     "name": "Komandirskie Russian Warship",
     "brand": "Vostok",
@@ -896,7 +895,7 @@
       "sold": true,
     "image": "../images/watches/IMG_3807.jpeg"
   },
-   {
+  {
      "id": "slava-columbus",
     "name": "500 year Anniversary Columbus",
     "brand": "Slava",
@@ -957,7 +956,7 @@
       "sold": true,
     "image": "../images/watches/IMG_3801.jpeg"
   },
-   {
+  {
      "id": "luch-ladies-gold-01",
     "name": "Ladies Gold",
     "brand": "Luch",
@@ -972,7 +971,7 @@
        "sold": true,
     "image": "../images/watches/IMG_3761.jpeg"
   },
-    {
+  {
    "id": "chaika-automatic-daydate-01",
     "name": "Automatic Day-Date",
     "brand": "Chaika",
@@ -987,7 +986,7 @@
        "sold": true,
     "image": "../images/watches/IMG_3752.jpeg"
   },
-   {
+  {
     "id": "vostok-komandirskie-Russia-Black01",
     "name": "Komandirskie Russia Black",
     "brand": "Vostok",
@@ -1019,7 +1018,7 @@
     "sold": true,
     "image": "../images/watches/IMG_4593.jpg"
   },
-   {
+  {
      "id": "vostok-buran",
     "name": "Buran",
     "brand": "Vostok",
@@ -1034,7 +1033,7 @@
     "sold": true,
      "image": "../images/watches/IMG_3577.jpg"
   },
-            {
+  {
      "id": "vostok-navy-white-blue",
     "name": "Navy Blue White Circle",
     "brand": "Vostok",
@@ -1049,7 +1048,7 @@
           "sold": true,    
     "image": "../images/watches/IMG_6927.jpg"
   },
-     {
+  {
    "id": "vostok-Amphibia-gold-01",
     "name": "Amphibia Gold",
     "brand": "Vostok",
@@ -1063,8 +1062,8 @@
     "description": "Soviet-era Vostok Amphibia, built for depths, worn with decades of patina, and the spirit of rugged engineering.",
    "sold": true,
           "image": "../images/watches/IMG_3684.jpg"
-  } ,
-     {
+  },
+  {
    "id": "vostok-Amphibia-antimagnetic-01",
     "name": "Amphibia Antimagnetic",
     "brand": "Vostok",
@@ -1079,7 +1078,7 @@
    "sold": true,
          "image": "../images/watches/Amphibia.jpg"
   },
-     {
+  {
      "id": "vostok-amphibia-submarine-01",
     "name": "Amphibia Submarine",
     "brand": "Vostok",
@@ -1200,7 +1199,7 @@
      "sold": true,
      "image": "../images/watches/IMG_3811.jpeg"
   },
-   {
+  {
    "id": "raketa-tv-case-02",
     "name": "TV Case White",
     "brand": "Raketa",
@@ -1215,7 +1214,7 @@
      "sold": true,
     "image": "../images/watches/IMG_3749.jpeg"
   },
-   {
+  {
      "id": "poljot-tv-case-01",
     "name": "TV Case",
     "brand": "Poljot",
@@ -1274,8 +1273,8 @@
     "description": "Soviet Naval Military Multi-branch Watch from the sky to the sea, the watch that is built to last.",
       "sold": true,
     "image": "../images/watches/IMG_3791.jpeg"
-  }  ,
-   {
+  },
+  {
    "id": "chaika-brown_sunburst-01",
     "name": "Brown Sunburst Push Corrector",
     "brand": "Chaika",
@@ -1290,7 +1289,7 @@
          "sold": true,
     "image": "../images/watches/IMG_3695.jpg"
   },
- {
+  {
    "id": "vostok-komandirskie-black-zakaz-02",
     "name": "Komandirskie Zakaz Mo USSR Black",
     "brand": "Vostok",
@@ -1305,7 +1304,7 @@
     "sold": true,
     "image": "../images/watches/IMG_3815.jpeg"
   },
-   {
+  {
    "id": "vostok-Komandirskie-Submarine-Fleet-01",
     "name": "Komandirskie Submarine Classic",
     "brand": "Vostok",
@@ -1365,7 +1364,7 @@
    "sold": true,
     "image": "../images/watches/IMG_3697.jpg"
   },
- {
+  {
      "id": "raketa-navy-24h-01",
     "name": "Navy 24h",
     "brand": "Raketa",
@@ -1395,7 +1394,7 @@
    "sold": true,
     "image": "../images/watches/submarine_classic1.jpg"
   },
- {
+  {
      "id": "vostok-komandirskie-ussr-blue-01",
     "name": "Komandirskie Submarine Blue",
     "brand": "Vostok",
@@ -1410,7 +1409,7 @@
      "sold": true,
     "image": "../images/watches/submarine_blueussr.jpg"
   },
- {
+  {
      "id": "cardi-vostok-racingtime-01",
     "name": "Capitan 'Racingtime' Chronoscope",
     "brand": "Cardi-Vostok",
@@ -1425,7 +1424,7 @@
   "sold": true,
     "image": "../images/watches/IMG_3829.jpeg"
   },
- {
+  {
      "id": "vostok-komandirskie-50years-gold",
     "name": "Komandirskie '50 Years Victory' Gold Commemorative Watch",
     "brand": "Vostok",
@@ -1440,7 +1439,7 @@
    "sold": true,
      "image": "../images/watches/50yearsgold.jpg"
   },
- {
+  {
      "id": "vostok-komandirskie-50years-gold",
     "name": "Komandirskie '50 Years Victory' Gold Commemorative Watch",
     "brand": "Vostok",
@@ -1470,7 +1469,7 @@
    "sold": true,
      "image": "../images/watches/50yearswhite.jpg"
   },
-   {
+  {
      "id": "vostok-komandirskie-50years-black",
     "name": "Komandirskie '50 Years Victory' Black Commemorative Watch",
     "brand": "Vostok",
@@ -1485,7 +1484,7 @@
     "sold": true,
      "image": "../images/watches/50yearsblack.jpg"
   },
- {
+  {
      "id": "vostok-komandirskie-Tank-Gold-02",
     "name": "Komandirskie Tank Classic",
     "brand": "Vostok",
@@ -1500,7 +1499,7 @@
   "sold": true,
     "image": "../images/watches/tank_classic.jpg"
   },
- {
+  {
      "id": "zarya-gold-linen-01",
     "name": "Gold Linen",
     "brand": "Zarya",
@@ -1514,7 +1513,7 @@
     "description": "A quiet piece of elegance - with original bracelet & forward-looking Soviet watch deisgn.",
   "sold": true,
     "image": "../images/watches/IMG_3759.jpeg"
-  }  ,
+  },
   {
     "id": "vostok-komandirskie-02",
     "name": "Komandirskie Paratrooper Gold",
@@ -1545,7 +1544,7 @@
      "sold": true,
     "image": "../images/watches/IMG_3757.jpeg"
   },
-           {
+  {
      "id": "vostok-commandos-gold",
     "name": "Commandos Gold",
     "brand": "Vostok",
@@ -1560,7 +1559,7 @@
             "sold": true,
     "image": "../images/watches/IMG_6931.jpg"
   },
- {
+  {
      "id": "vostok-airforce-navy-white",
     "name": "Komandirskie Airforce Navy White",
     "brand": "Vostok",
@@ -1590,7 +1589,7 @@
     "sold": true,
     "image": "../images/watches/IMG_6922.jpg"
   },
- {
+  {
      "id": "vostok-airforce-dark-blue",
     "name": "Komandirskie Fighter Jets Dark Blue",
     "brand": "Vostok",
@@ -1650,7 +1649,7 @@
    "sold": true,
     "image": "../images/watches/ship2.jpg"
   },
- {
+  {
      "id": "zarya-ladies-silver-sunburst-01",
     "name": "Ladies Silver Sunburst",
     "brand": "Zarya",
@@ -1665,7 +1664,7 @@
    "sold": true,
     "image": "../images/watches/IMG_3767.jpeg"
   },
- {
+  {
    "id": "vostok-Amphibia-purple-01",
     "name": "Amphibia Purple",
     "brand": "Vostok",
@@ -1710,7 +1709,7 @@
    "sold": true,
     "image": "../images/watches/ship.jpg"
   },
- {
+  {
    "id": "vostok-Amphibia-darkblue-01",
     "name": "Amphibia Dark Blue",
     "brand": "Vostok",
@@ -1725,7 +1724,7 @@
   "sold": true,
     "image": "../images/watches/amphibia_blue.jpg"
   },
- {
+  {
      "id": "vostok-komandirskie-submarine-blue-01",
     "name": "Komandirskie Submarine Blue",
     "brand": "Vostok",
@@ -1739,8 +1738,8 @@
     "description": "Soviet Naval Military Watch in striking blue and built to last.",
   "sold": true,
     "image": "../images/watches/IMG_3788.jpeg"
-  }  ,
-   {
+  },
+  {
      "id": "vostok-komandirskie-submarine-blue-03",
     "name": "Komandirskie Submarine Blue with Gold",
     "brand": "Vostok",
@@ -1755,7 +1754,7 @@
     "sold": true,
     "image": "../images/watches/submarine_blue.jpg"
   },
- {
+  {
      "id": "vostok-komandirskie-scubadude-01",
     "name": "Komandirskie Scuba Dude",
     "brand": "Vostok",
@@ -1770,7 +1769,7 @@
    "sold": true,
     "image": "../images/watches/IMG_3837.jpeg"
   },
- {
+  {
      "id": "vostok-komandirskie-Tank-Gold",
     "name": "Komandirskie Tank Gold",
     "brand": "Vostok",
@@ -1815,7 +1814,7 @@
      "sold": true,
     "image": "../images/watches/navy_gold.jpg"
   },
-     {
+  {
      "id": "vostok-komandirskie-Black-Red-Star-02",
     "name": "Komandirskie Black Red Star",
     "brand": "Vostok",
@@ -1830,7 +1829,7 @@
          "sold": true,
     "image": "../images/watches/black_star1.jpg"
   },
-   {
+  {
      "id": "vostok-komandirskie-multibranch-white-01",
     "name": "Komandirskie Airforce+Navy White",
     "brand": "Vostok",
@@ -1845,7 +1844,7 @@
        "sold": true,
     "image": "../images/watches/IMG_3795.jpeg"
   },
-   {
+  {
      "id": "vostok-komandirskie-Zakaz",
     "name": "Komandirskie Zakaz Mo USSR Black",
     "brand": "Vostok",
@@ -1860,7 +1859,7 @@
        "sold": true,
     "image": "../images/watches/zakaz_black.jpg"
   },
-   {
+  {
    "id": "slava-moscow-01",
     "name": "Moscow",
     "brand": "Slava",
@@ -1875,7 +1874,7 @@
           "sold": true,
     "image": "../images/watches/IMG_3690.jpg"
   },
-   {
+  {
      "id": "vostok-komandirskie-submarine-tropical-01",
     "name": "Komandirskie Submarine Tropical",
     "brand": "Vostok",
@@ -1890,7 +1889,7 @@
         "sold": true,
     "image": "../images/watches/IMG_3721.jpg"
   },
-    {
+  {
      "id": "16",
     "name": "Amphibia Submarine Captain",
     "brand": "Vostok",
@@ -1905,7 +1904,7 @@
          "sold": true,
     "image": "../images/watches/IMG_7976.jpg"
   },
-    {
+  {
      "id": "35",
     "name": "Komandirskie Gillette Blue 2 Limited Edition",
     "brand": "Vostok",
@@ -1920,7 +1919,7 @@
         "sold": true,
     "image": "../images/watches/gilette.jpg"
   },
-   {
+  {
    "id": "32",
     "name": "Komandirskie '50 Years of Victory' cadet version",
     "brand": "Vostok",
@@ -1935,7 +1934,7 @@
        "sold": true,
     "image": "../images/watches/IMG_3609.jpg"
   },
-   {
+  {
      "id": "17",
     "name": "Amphibia Admiral Kuznetzov",
     "brand": "Vostok",
@@ -1950,7 +1949,7 @@
           "sold": true,
     "image": "../images/watches/IMG_7977.jpg"
   },
-    {
+  {
    "id": "raketa-tv-case-01",
     "name": "TV Case White",
     "brand": "Raketa",
@@ -1965,7 +1964,7 @@
           "sold": true,
     "image": "../images/watches/IMG_3615.jpg"
   },
-    {
+  {
    "id": "raketa-simple-dress-01",
     "name": "Simple Dress",
     "brand": "Raketa",
@@ -1980,7 +1979,7 @@
          "sold": true,
     "image": "../images/watches/IMG_3741.jpeg"
   },
-   {
+  {
    "id": "20",
     "name": "Komandirskie Green",
     "brand": "Vostok",
@@ -1995,7 +1994,7 @@
          "sold": true,
     "image": "../images/watches/IMG_3713.jpg"
   },
-   {
+  {
      "id": "13",
     "name": "Amphibia KGB USSR",
     "brand": "Vostok",
@@ -2010,7 +2009,7 @@
         "sold": true,
     "image": "../images/watches/IMG_7974.jpg"
   },
-    {
+  {
      "id": "25",
     "name": "Komandirskie USSR Gold",
     "brand": "Vostok",
@@ -2025,7 +2024,7 @@
          "sold": true,
     "image": "../images/watches/IMG_7970.jpg"
   },
-    {
+  {
     "id": "48",
     "name": "Komandirskie Zakaz Mo USSR White",
     "brand": "Vostok",
@@ -2040,7 +2039,7 @@
          "sold": true,
     "image": "../images/watches/IMG_7961.jpg"
   },
-    {
+  {
      "id": "7",
     "name": "Capitan Chronoscope 4-Star",
     "brand": "Cardi-Vostok",
@@ -2054,5 +2053,5 @@
     "description": "90s Russian experimental design - when Soviet watchmaking broke the rules.",
           "sold": true,
     "image": "../images/watches/cardivostok_4stars.jpg"
-  } 
+  }
 ]
