@@ -238,7 +238,7 @@
         "day-date",
         "watch history"
       ],
-      "featured": true,
+      "featured": false,
       "published": true,
       "readyToPublish": false,
       "series": "weekly-editorial",
@@ -263,9 +263,9 @@
         "Lip",
         "watch history"
       ],
-      "featured": false,
-      "published": false,
-      "readyToPublish": true,
+      "featured": true,
+      "published": true,
+      "readyToPublish": false,
       "series": "weekly-editorial",
       "seriesOrder": 6,
       "publishAt": "2026-12-21T12:00:00+08:00"
